@@ -21,4 +21,5 @@
 "./Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_uart.o"
 "./Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_uart_ex.o"
 "./Software/Button_logic/Button.o"
+"./Software/Inter_led_btn/Inter_led_btn.o"
 "./Software/Led_toggle/Led_toggle.o"

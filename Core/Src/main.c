@@ -94,6 +94,15 @@ int main(void)
   MX_USART2_UART_Init();
   /* USER CODE BEGIN 2 */
 
+
+  // press_btn() poate modifica starea ledului la o frecventa de 25 Hz perioada de 40ms
+  // led_toggle() verifica apasarea butonului la o frecventa de 100 Hz perioada de 10ms
+  // datorita esantionarii la o frecventa de 50Hz problema cu debouncing este rezolvata
+  // starea ledului este esantionata la 25Hz si modificabila doar odata pe o perioada de 40ms
+
+  press_btn();
+  led_toggle();
+
   /* USER CODE END 2 */
 
   /* Infinite loop */
@@ -101,8 +110,7 @@ int main(void)
   while (1)
   {
 
-	  Press_button();
-	  Led_toggle(10);
+
     /* USER CODE END WHILE */
 
     /* USER CODE BEGIN 3 */

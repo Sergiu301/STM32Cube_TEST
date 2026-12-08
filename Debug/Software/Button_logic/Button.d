@@ -1,5 +1,6 @@
 Software/Button_logic/Button.o: ../Software/Button_logic/Button.c \
- ../Software/Button_logic/Button.h ../Software/Button_logic/Button_I.h \
+ D:/BlueStreamLine/STM32Cube_TEST/Software/Inter_led_btn/Inter_led_btn.h \
+ ../Software/Button_logic/Button_I.h \
  ../Drivers/STM32F0xx_HAL_Driver/Inc/stm32f0xx_hal.h \
  ../Core/Inc/stm32f0xx_hal_conf.h \
  ../Drivers/STM32F0xx_HAL_Driver/Inc/stm32f0xx_hal_rcc.h \
@@ -27,8 +28,8 @@ Software/Button_logic/Button.o: ../Software/Button_logic/Button.c \
  ../Drivers/STM32F0xx_HAL_Driver/Inc/stm32f0xx_hal_pwr_ex.h \
  ../Drivers/STM32F0xx_HAL_Driver/Inc/stm32f0xx_hal_uart.h \
  ../Drivers/STM32F0xx_HAL_Driver/Inc/stm32f0xx_hal_uart_ex.h \
- ../Software/Button_logic/Button_E.h
-../Software/Button_logic/Button.h:
+ ../Software/Button_logic/Button.h
+D:/BlueStreamLine/STM32Cube_TEST/Software/Inter_led_btn/Inter_led_btn.h:
 ../Software/Button_logic/Button_I.h:
 ../Drivers/STM32F0xx_HAL_Driver/Inc/stm32f0xx_hal.h:
 ../Core/Inc/stm32f0xx_hal_conf.h:
@@ -57,4 +58,4 @@ Software/Button_logic/Button.o: ../Software/Button_logic/Button.c \
 ../Drivers/STM32F0xx_HAL_Driver/Inc/stm32f0xx_hal_pwr_ex.h:
 ../Drivers/STM32F0xx_HAL_Driver/Inc/stm32f0xx_hal_uart.h:
 ../Drivers/STM32F0xx_HAL_Driver/Inc/stm32f0xx_hal_uart_ex.h:
-../Software/Button_logic/Button_E.h:
+../Software/Button_logic/Button.h:

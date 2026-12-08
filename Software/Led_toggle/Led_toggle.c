@@ -1,43 +1,31 @@
-#include "Led_toggle.h"
+#include "Inter_led_btn.h"
 #include "Led_toggle_I.h"
-#include "Button_E.h"
+#include "Led_toggle.h"
+
+void led_toggle() {
+
+	uint32_t last_time = HAL_GetTick();
+
+	while(1) {
+
+		if(HAL_GetTick() - last_time > 10) { // 100Hz period
+			last_time = HAL_GetTick();
+
+			switch(GetBlink_State()) {
+				case 0:
+					HAL_GPIO_WritePin(GPIOA, GPIO_PIN_5, 0);
+				case 1:
+					HAL_GPIO_TogglePin(GPIOA, GPIO_PIN_5);
+				default:
+					HAL_GPIO_WritePin(GPIOA, GPIO_PIN_5, 0);
 
 
-void Led_toggle(int freq) {
+			}
 
-	if(!time_ms && blink_led) {
-		time_ms = 1000 / freq; // because freq is in Hz
+
+		}
+
 
 	}
-
-	// State machine 2 states
-
-	switch(blink_led){
-
-		case 0:
-			HAL_GPIO_WritePin(GPIOA, GPIO_PIN_5, 0);
-			break;
-
-
-		case 1:
-			HAL_Delay(time_ms);
-			HAL_GPIO_TogglePin(GPIOA, GPIO_PIN_5);
-			break;
-
-		default:
-			HAL_GPIO_WritePin(GPIOA, GPIO_PIN_5, 0);
-			break;
-
-	}
-
-	//Echivalent
-
-	/*if(!blink_led) HAL_GPIO_WritePin(GPIOA, GPIO_PIN_5, 0);
-
-	else if(blink_led) { // blink_led -> "Button_I.h"
-
-		HAL_Delay(time_ms);
-		HAL_GPIO_TogglePin(GPIOA, GPIO_PIN_5);
-	}*/
 
 }
