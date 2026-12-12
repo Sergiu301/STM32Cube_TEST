@@ -4471,6 +4471,15 @@ Discarded input sections
  .group         0x00000000        0xc ./Software/Led_toggle/Led_toggle.o
  .group         0x00000000        0xc ./Software/Led_toggle/Led_toggle.o
  .group         0x00000000        0xc ./Software/Led_toggle/Led_toggle.o
+ .group         0x00000000        0xc ./Software/Led_toggle/Led_toggle.o
+ .group         0x00000000        0xc ./Software/Led_toggle/Led_toggle.o
+ .group         0x00000000        0xc ./Software/Led_toggle/Led_toggle.o
+ .group         0x00000000        0xc ./Software/Led_toggle/Led_toggle.o
+ .group         0x00000000        0xc ./Software/Led_toggle/Led_toggle.o
+ .group         0x00000000        0xc ./Software/Led_toggle/Led_toggle.o
+ .group         0x00000000        0xc ./Software/Led_toggle/Led_toggle.o
+ .group         0x00000000        0xc ./Software/Led_toggle/Led_toggle.o
+ .group         0x00000000        0xc ./Software/Led_toggle/Led_toggle.o
  .text          0x00000000        0x0 ./Software/Led_toggle/Led_toggle.o
  .data          0x00000000        0x0 ./Software/Led_toggle/Led_toggle.o
  .bss           0x00000000        0x0 ./Software/Led_toggle/Led_toggle.o
@@ -4514,6 +4523,15 @@ Discarded input sections
  .debug_macro   0x00000000      0x5ba ./Software/Led_toggle/Led_toggle.o
  .debug_macro   0x00000000       0x44 ./Software/Led_toggle/Led_toggle.o
  .debug_macro   0x00000000      0x435 ./Software/Led_toggle/Led_toggle.o
+ .debug_macro   0x00000000       0x5b ./Software/Led_toggle/Led_toggle.o
+ .debug_macro   0x00000000       0x74 ./Software/Led_toggle/Led_toggle.o
+ .debug_macro   0x00000000      0x106 ./Software/Led_toggle/Led_toggle.o
+ .debug_macro   0x00000000      0x15a ./Software/Led_toggle/Led_toggle.o
+ .debug_macro   0x00000000       0xac ./Software/Led_toggle/Led_toggle.o
+ .debug_macro   0x00000000       0x10 ./Software/Led_toggle/Led_toggle.o
+ .debug_macro   0x00000000       0x1f ./Software/Led_toggle/Led_toggle.o
+ .debug_macro   0x00000000      0x486 ./Software/Led_toggle/Led_toggle.o
+ .debug_macro   0x00000000       0xdd ./Software/Led_toggle/Led_toggle.o
  .text          0x00000000        0x0 D:/BlueStreamLine/stm32cubeIDE/STM32CubeIDE_2.2.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libc_nano.a(libc_a-exit.o)
  .data          0x00000000        0x0 D:/BlueStreamLine/stm32cubeIDE/STM32CubeIDE_2.2.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libc_nano.a(libc_a-exit.o)
  .bss           0x00000000        0x0 D:/BlueStreamLine/stm32cubeIDE/STM32CubeIDE_2.2.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libc_nano.a(libc_a-exit.o)
@@ -4828,7 +4846,7 @@ LOAD D:/BlueStreamLine/stm32cubeIDE/STM32CubeIDE_2.2.0/STM32CubeIDE/plugins/com.
                 0x08000000                g_pfnVectors
                 0x080000bc                        . = ALIGN (0x4)
 
-.text           0x080000c0     0x4bb0
+.text           0x080000c0     0x4bd8
                 0x080000c0                        . = ALIGN (0x4)
  *(.text)
  .text          0x080000c0       0x48 D:/BlueStreamLine/stm32cubeIDE/STM32CubeIDE_2.2.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v6-m/nofp/crtbegin.o
@@ -5238,121 +5256,121 @@ LOAD D:/BlueStreamLine/stm32cubeIDE/STM32CubeIDE_2.2.0/STM32CubeIDE/plugins/com.
  .text.prvInsertBlockIntoFreeList
                 0x08004a94       0xb0 ./Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.o
  .text.ButtonTask
-                0x08004b44       0x34 ./Software/Button_logic/Button.o
+                0x08004b44       0x48 ./Software/Button_logic/Button.o
                 0x08004b44                ButtonTask
  .text.GetBlink_State
-                0x08004b78       0x14 ./Software/Inter_led_btn/Inter_led_btn.o
-                0x08004b78                GetBlink_State
+                0x08004b8c       0x14 ./Software/Inter_led_btn/Inter_led_btn.o
+                0x08004b8c                GetBlink_State
  .text.ChangeBlink_State
-                0x08004b8c       0x20 ./Software/Inter_led_btn/Inter_led_btn.o
-                0x08004b8c                ChangeBlink_State
- .text.LedTask  0x08004bac       0x40 ./Software/Led_toggle/Led_toggle.o
-                0x08004bac                LedTask
- .text.memset   0x08004bec       0x10 D:/BlueStreamLine/stm32cubeIDE/STM32CubeIDE_2.2.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libc_nano.a(libc_a-memset.o)
-                0x08004bec                memset
+                0x08004ba0       0x20 ./Software/Inter_led_btn/Inter_led_btn.o
+                0x08004ba0                ChangeBlink_State
+ .text.LedTask  0x08004bc0       0x54 ./Software/Led_toggle/Led_toggle.o
+                0x08004bc0                LedTask
+ .text.memset   0x08004c14       0x10 D:/BlueStreamLine/stm32cubeIDE/STM32CubeIDE_2.2.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libc_nano.a(libc_a-memset.o)
+                0x08004c14                memset
  .text.__libc_init_array
-                0x08004bfc       0x48 D:/BlueStreamLine/stm32cubeIDE/STM32CubeIDE_2.2.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libc_nano.a(libc_a-init.o)
-                0x08004bfc                __libc_init_array
- .text.memcpy   0x08004c44       0x12 D:/BlueStreamLine/stm32cubeIDE/STM32CubeIDE_2.2.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libc_nano.a(libc_a-memcpy-stub.o)
-                0x08004c44                memcpy
+                0x08004c24       0x48 D:/BlueStreamLine/stm32cubeIDE/STM32CubeIDE_2.2.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libc_nano.a(libc_a-init.o)
+                0x08004c24                __libc_init_array
+ .text.memcpy   0x08004c6c       0x12 D:/BlueStreamLine/stm32cubeIDE/STM32CubeIDE_2.2.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libc_nano.a(libc_a-memcpy-stub.o)
+                0x08004c6c                memcpy
  *(.glue_7)
- .glue_7        0x08004c56        0x0 linker stubs
+ .glue_7        0x08004c7e        0x0 linker stubs
  *(.glue_7t)
- .glue_7t       0x08004c56        0x0 linker stubs
+ .glue_7t       0x08004c7e        0x0 linker stubs
  *(.eh_frame)
- *fill*         0x08004c56        0x2 
- .eh_frame      0x08004c58        0x0 D:/BlueStreamLine/stm32cubeIDE/STM32CubeIDE_2.2.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v6-m/nofp/crtbegin.o
+ *fill*         0x08004c7e        0x2 
+ .eh_frame      0x08004c80        0x0 D:/BlueStreamLine/stm32cubeIDE/STM32CubeIDE_2.2.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v6-m/nofp/crtbegin.o
  *(.init)
- .init          0x08004c58        0x4 D:/BlueStreamLine/stm32cubeIDE/STM32CubeIDE_2.2.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v6-m/nofp/crti.o
-                0x08004c58                _init
- .init          0x08004c5c        0x8 D:/BlueStreamLine/stm32cubeIDE/STM32CubeIDE_2.2.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v6-m/nofp/crtn.o
+ .init          0x08004c80        0x4 D:/BlueStreamLine/stm32cubeIDE/STM32CubeIDE_2.2.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v6-m/nofp/crti.o
+                0x08004c80                _init
+ .init          0x08004c84        0x8 D:/BlueStreamLine/stm32cubeIDE/STM32CubeIDE_2.2.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v6-m/nofp/crtn.o
  *(.fini)
- .fini          0x08004c64        0x4 D:/BlueStreamLine/stm32cubeIDE/STM32CubeIDE_2.2.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v6-m/nofp/crti.o
-                0x08004c64                _fini
- .fini          0x08004c68        0x8 D:/BlueStreamLine/stm32cubeIDE/STM32CubeIDE_2.2.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v6-m/nofp/crtn.o
-                0x08004c70                        . = ALIGN (0x4)
-                0x08004c70                        _etext = .
+ .fini          0x08004c8c        0x4 D:/BlueStreamLine/stm32cubeIDE/STM32CubeIDE_2.2.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v6-m/nofp/crti.o
+                0x08004c8c                _fini
+ .fini          0x08004c90        0x8 D:/BlueStreamLine/stm32cubeIDE/STM32CubeIDE_2.2.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v6-m/nofp/crtn.o
+                0x08004c98                        . = ALIGN (0x4)
+                0x08004c98                        _etext = .
 
-.vfp11_veneer   0x08004c70        0x0
- .vfp11_veneer  0x08004c70        0x0 linker stubs
+.vfp11_veneer   0x08004c98        0x0
+ .vfp11_veneer  0x08004c98        0x0 linker stubs
 
-.v4_bx          0x08004c70        0x0
- .v4_bx         0x08004c70        0x0 linker stubs
+.v4_bx          0x08004c98        0x0
+ .v4_bx         0x08004c98        0x0 linker stubs
 
-.iplt           0x08004c70        0x0
- .iplt          0x08004c70        0x0 D:/BlueStreamLine/stm32cubeIDE/STM32CubeIDE_2.2.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v6-m/nofp/crtbegin.o
+.iplt           0x08004c98        0x0
+ .iplt          0x08004c98        0x0 D:/BlueStreamLine/stm32cubeIDE/STM32CubeIDE_2.2.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v6-m/nofp/crtbegin.o
 
-.rodata         0x08004c70       0xd4
-                0x08004c70                        . = ALIGN (0x4)
+.rodata         0x08004c98       0xd4
+                0x08004c98                        . = ALIGN (0x4)
  *(.rodata)
- .rodata        0x08004c70       0x14 ./Core/Src/freertos.o
- .rodata        0x08004c84        0x5 ./Middlewares/Third_Party/FreeRTOS/Source/tasks.o
- *fill*         0x08004c89        0x3 
- .rodata        0x08004c8c        0xd ./Middlewares/Third_Party/FreeRTOS/Source/timers.o
+ .rodata        0x08004c98       0x14 ./Core/Src/freertos.o
+ .rodata        0x08004cac        0x5 ./Middlewares/Third_Party/FreeRTOS/Source/tasks.o
+ *fill*         0x08004cb1        0x3 
+ .rodata        0x08004cb4        0xd ./Middlewares/Third_Party/FreeRTOS/Source/timers.o
  *(.rodata*)
- *fill*         0x08004c99        0x3 
+ *fill*         0x08004cc1        0x3 
  .rodata.ButtonTask_attributes
-                0x08004c9c       0x24 ./Core/Src/freertos.o
-                0x08004c9c                ButtonTask_attributes
+                0x08004cc4       0x24 ./Core/Src/freertos.o
+                0x08004cc4                ButtonTask_attributes
  .rodata.LedTask_attributes
-                0x08004cc0       0x24 ./Core/Src/freertos.o
-                0x08004cc0                LedTask_attributes
+                0x08004ce8       0x24 ./Core/Src/freertos.o
+                0x08004ce8                LedTask_attributes
  .rodata.AHBPrescTable
-                0x08004ce4       0x10 ./Core/Src/system_stm32f0xx.o
-                0x08004ce4                AHBPrescTable
+                0x08004d0c       0x10 ./Core/Src/system_stm32f0xx.o
+                0x08004d0c                AHBPrescTable
  .rodata.APBPrescTable
-                0x08004cf4        0x8 ./Core/Src/system_stm32f0xx.o
-                0x08004cf4                APBPrescTable
+                0x08004d1c        0x8 ./Core/Src/system_stm32f0xx.o
+                0x08004d1c                APBPrescTable
  .rodata.aPLLMULFactorTable.1
-                0x08004cfc       0x10 ./Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_rcc.o
+                0x08004d24       0x10 ./Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_rcc.o
  .rodata.aPredivFactorTable.0
-                0x08004d0c       0x10 ./Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_rcc.o
+                0x08004d34       0x10 ./Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_rcc.o
  .rodata.prvProcessReceivedCommands
-                0x08004d1c       0x28 ./Middlewares/Third_Party/FreeRTOS/Source/timers.o
-                0x08004d44                        . = ALIGN (0x4)
+                0x08004d44       0x28 ./Middlewares/Third_Party/FreeRTOS/Source/timers.o
+                0x08004d6c                        . = ALIGN (0x4)
 
-.ARM.extab      0x08004d44        0x0
-                0x08004d44                        . = ALIGN (0x4)
+.ARM.extab      0x08004d6c        0x0
+                0x08004d6c                        . = ALIGN (0x4)
  *(.ARM.extab* .gnu.linkonce.armextab.*)
-                0x08004d44                        . = ALIGN (0x4)
+                0x08004d6c                        . = ALIGN (0x4)
 
-.ARM            0x08004d44        0x0
-                0x08004d44                        . = ALIGN (0x4)
-                0x08004d44                        __exidx_start = .
+.ARM            0x08004d6c        0x0
+                0x08004d6c                        . = ALIGN (0x4)
+                0x08004d6c                        __exidx_start = .
  *(.ARM.exidx*)
-                0x08004d44                        __exidx_end = .
-                0x08004d44                        . = ALIGN (0x4)
+                0x08004d6c                        __exidx_end = .
+                0x08004d6c                        . = ALIGN (0x4)
 
-.preinit_array  0x08004d44        0x0
-                0x08004d44                        . = ALIGN (0x4)
-                0x08004d44                        PROVIDE (__preinit_array_start = .)
+.preinit_array  0x08004d6c        0x0
+                0x08004d6c                        . = ALIGN (0x4)
+                0x08004d6c                        PROVIDE (__preinit_array_start = .)
  *(.preinit_array*)
-                0x08004d44                        PROVIDE (__preinit_array_end = .)
-                0x08004d44                        . = ALIGN (0x4)
+                0x08004d6c                        PROVIDE (__preinit_array_end = .)
+                0x08004d6c                        . = ALIGN (0x4)
 
-.init_array     0x08004d44        0x4
-                0x08004d44                        . = ALIGN (0x4)
-                0x08004d44                        PROVIDE (__init_array_start = .)
+.init_array     0x08004d6c        0x4
+                0x08004d6c                        . = ALIGN (0x4)
+                0x08004d6c                        PROVIDE (__init_array_start = .)
  *(SORT_BY_NAME(.init_array.*))
  *(.init_array*)
- .init_array    0x08004d44        0x4 D:/BlueStreamLine/stm32cubeIDE/STM32CubeIDE_2.2.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v6-m/nofp/crtbegin.o
-                0x08004d48                        PROVIDE (__init_array_end = .)
-                0x08004d48                        . = ALIGN (0x4)
+ .init_array    0x08004d6c        0x4 D:/BlueStreamLine/stm32cubeIDE/STM32CubeIDE_2.2.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v6-m/nofp/crtbegin.o
+                0x08004d70                        PROVIDE (__init_array_end = .)
+                0x08004d70                        . = ALIGN (0x4)
 
-.fini_array     0x08004d48        0x4
-                0x08004d48                        . = ALIGN (0x4)
+.fini_array     0x08004d70        0x4
+                0x08004d70                        . = ALIGN (0x4)
                 [!provide]                        PROVIDE (__fini_array_start = .)
  *(SORT_BY_NAME(.fini_array.*))
  *(.fini_array*)
- .fini_array    0x08004d48        0x4 D:/BlueStreamLine/stm32cubeIDE/STM32CubeIDE_2.2.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v6-m/nofp/crtbegin.o
+ .fini_array    0x08004d70        0x4 D:/BlueStreamLine/stm32cubeIDE/STM32CubeIDE_2.2.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v6-m/nofp/crtbegin.o
                 [!provide]                        PROVIDE (__fini_array_end = .)
-                0x08004d4c                        . = ALIGN (0x4)
-                0x08004d4c                        _sidata = LOADADDR (.data)
+                0x08004d74                        . = ALIGN (0x4)
+                0x08004d74                        _sidata = LOADADDR (.data)
 
-.rel.dyn        0x08004d4c        0x0
- .rel.iplt      0x08004d4c        0x0 D:/BlueStreamLine/stm32cubeIDE/STM32CubeIDE_2.2.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v6-m/nofp/crtbegin.o
+.rel.dyn        0x08004d74        0x0
+ .rel.iplt      0x08004d74        0x0 D:/BlueStreamLine/stm32cubeIDE/STM32CubeIDE_2.2.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v6-m/nofp/crtbegin.o
 
-.data           0x20000000       0x10 load address 0x08004d4c
+.data           0x20000000       0x14 load address 0x08004d74
                 0x20000000                        . = ALIGN (0x4)
                 0x20000000                        _sdata = .
  *(.data)
@@ -5369,135 +5387,138 @@ LOAD D:/BlueStreamLine/stm32cubeIDE/STM32CubeIDE_2.2.0/STM32CubeIDE/plugins/com.
  *fill*         0x20000009        0x3 
  .data.uxCriticalNesting
                 0x2000000c        0x4 ./Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM0/port.o
+ .data.prev_btn_state.0
+                0x20000010        0x4 ./Software/Button_logic/Button.o
  *(.RamFunc)
  *(.RamFunc*)
-                0x20000010                        . = ALIGN (0x4)
-                0x20000010                        _edata = .
+                0x20000014                        . = ALIGN (0x4)
+                0x20000014                        _edata = .
 
-.igot.plt       0x20000010        0x0 load address 0x08004d5c
- .igot.plt      0x20000010        0x0 D:/BlueStreamLine/stm32cubeIDE/STM32CubeIDE_2.2.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v6-m/nofp/crtbegin.o
-                0x20000010                        . = ALIGN (0x4)
+.igot.plt       0x20000014        0x0 load address 0x08004d88
+ .igot.plt      0x20000014        0x0 D:/BlueStreamLine/stm32cubeIDE/STM32CubeIDE_2.2.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v6-m/nofp/crtbegin.o
+                0x20000014                        . = ALIGN (0x4)
 
-.bss            0x20000010     0x1a40 load address 0x08004d5c
-                0x20000010                        _sbss = .
-                0x20000010                        __bss_start__ = _sbss
+.bss            0x20000014     0x1a40 load address 0x08004d88
+                0x20000014                        _sbss = .
+                0x20000014                        __bss_start__ = _sbss
  *(.bss)
- .bss           0x20000010       0x1c D:/BlueStreamLine/stm32cubeIDE/STM32CubeIDE_2.2.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v6-m/nofp/crtbegin.o
+ .bss           0x20000014       0x1c D:/BlueStreamLine/stm32cubeIDE/STM32CubeIDE_2.2.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v6-m/nofp/crtbegin.o
  *(.bss*)
  .bss.ButtonTaskHandle
-                0x2000002c        0x4 ./Core/Src/freertos.o
-                0x2000002c                ButtonTaskHandle
- .bss.LedTaskHandle
                 0x20000030        0x4 ./Core/Src/freertos.o
-                0x20000030                LedTaskHandle
- .bss.htim6     0x20000034       0x48 ./Core/Src/stm32f0xx_hal_timebase_tim.o
-                0x20000034                htim6
- .bss.huart2    0x2000007c       0x88 ./Core/Src/usart.o
-                0x2000007c                huart2
- .bss.uwTick    0x20000104        0x4 ./Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal.o
-                0x20000104                uwTick
+                0x20000030                ButtonTaskHandle
+ .bss.LedTaskHandle
+                0x20000034        0x4 ./Core/Src/freertos.o
+                0x20000034                LedTaskHandle
+ .bss.htim6     0x20000038       0x48 ./Core/Src/stm32f0xx_hal_timebase_tim.o
+                0x20000038                htim6
+ .bss.huart2    0x20000080       0x88 ./Core/Src/usart.o
+                0x20000080                huart2
+ .bss.uwTick    0x20000108        0x4 ./Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal.o
+                0x20000108                uwTick
  .bss.KernelState
-                0x20000108        0x4 ./Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.o
- .bss.Idle_TCB  0x2000010c       0x5c ./Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.o
+                0x2000010c        0x4 ./Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.o
+ .bss.Idle_TCB  0x20000110       0x5c ./Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.o
  .bss.Idle_Stack
-                0x20000168      0x200 ./Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.o
+                0x2000016c      0x200 ./Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.o
  .bss.Timer_TCB
-                0x20000368       0x5c ./Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.o
+                0x2000036c       0x5c ./Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.o
  .bss.Timer_Stack
-                0x200003c4      0x400 ./Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.o
+                0x200003c8      0x400 ./Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.o
  .bss.xQueueRegistry
-                0x200007c4       0x40 ./Middlewares/Third_Party/FreeRTOS/Source/queue.o
-                0x200007c4                xQueueRegistry
+                0x200007c8       0x40 ./Middlewares/Third_Party/FreeRTOS/Source/queue.o
+                0x200007c8                xQueueRegistry
  .bss.pxCurrentTCB
-                0x20000804        0x4 ./Middlewares/Third_Party/FreeRTOS/Source/tasks.o
-                0x20000804                pxCurrentTCB
+                0x20000808        0x4 ./Middlewares/Third_Party/FreeRTOS/Source/tasks.o
+                0x20000808                pxCurrentTCB
  .bss.pxReadyTasksLists
-                0x20000808      0x460 ./Middlewares/Third_Party/FreeRTOS/Source/tasks.o
+                0x2000080c      0x460 ./Middlewares/Third_Party/FreeRTOS/Source/tasks.o
  .bss.xDelayedTaskList1
-                0x20000c68       0x14 ./Middlewares/Third_Party/FreeRTOS/Source/tasks.o
+                0x20000c6c       0x14 ./Middlewares/Third_Party/FreeRTOS/Source/tasks.o
  .bss.xDelayedTaskList2
-                0x20000c7c       0x14 ./Middlewares/Third_Party/FreeRTOS/Source/tasks.o
+                0x20000c80       0x14 ./Middlewares/Third_Party/FreeRTOS/Source/tasks.o
  .bss.pxDelayedTaskList
-                0x20000c90        0x4 ./Middlewares/Third_Party/FreeRTOS/Source/tasks.o
- .bss.pxOverflowDelayedTaskList
                 0x20000c94        0x4 ./Middlewares/Third_Party/FreeRTOS/Source/tasks.o
+ .bss.pxOverflowDelayedTaskList
+                0x20000c98        0x4 ./Middlewares/Third_Party/FreeRTOS/Source/tasks.o
  .bss.xPendingReadyList
-                0x20000c98       0x14 ./Middlewares/Third_Party/FreeRTOS/Source/tasks.o
+                0x20000c9c       0x14 ./Middlewares/Third_Party/FreeRTOS/Source/tasks.o
  .bss.xTasksWaitingTermination
-                0x20000cac       0x14 ./Middlewares/Third_Party/FreeRTOS/Source/tasks.o
+                0x20000cb0       0x14 ./Middlewares/Third_Party/FreeRTOS/Source/tasks.o
  .bss.uxDeletedTasksWaitingCleanUp
-                0x20000cc0        0x4 ./Middlewares/Third_Party/FreeRTOS/Source/tasks.o
+                0x20000cc4        0x4 ./Middlewares/Third_Party/FreeRTOS/Source/tasks.o
  .bss.xSuspendedTaskList
-                0x20000cc4       0x14 ./Middlewares/Third_Party/FreeRTOS/Source/tasks.o
+                0x20000cc8       0x14 ./Middlewares/Third_Party/FreeRTOS/Source/tasks.o
  .bss.uxCurrentNumberOfTasks
-                0x20000cd8        0x4 ./Middlewares/Third_Party/FreeRTOS/Source/tasks.o
- .bss.xTickCount
                 0x20000cdc        0x4 ./Middlewares/Third_Party/FreeRTOS/Source/tasks.o
- .bss.uxTopReadyPriority
+ .bss.xTickCount
                 0x20000ce0        0x4 ./Middlewares/Third_Party/FreeRTOS/Source/tasks.o
- .bss.xSchedulerRunning
+ .bss.uxTopReadyPriority
                 0x20000ce4        0x4 ./Middlewares/Third_Party/FreeRTOS/Source/tasks.o
- .bss.uxPendedTicks
+ .bss.xSchedulerRunning
                 0x20000ce8        0x4 ./Middlewares/Third_Party/FreeRTOS/Source/tasks.o
- .bss.xYieldPending
+ .bss.uxPendedTicks
                 0x20000cec        0x4 ./Middlewares/Third_Party/FreeRTOS/Source/tasks.o
- .bss.xNumOfOverflows
+ .bss.xYieldPending
                 0x20000cf0        0x4 ./Middlewares/Third_Party/FreeRTOS/Source/tasks.o
- .bss.uxTaskNumber
+ .bss.xNumOfOverflows
                 0x20000cf4        0x4 ./Middlewares/Third_Party/FreeRTOS/Source/tasks.o
- .bss.xNextTaskUnblockTime
+ .bss.uxTaskNumber
                 0x20000cf8        0x4 ./Middlewares/Third_Party/FreeRTOS/Source/tasks.o
- .bss.xIdleTaskHandle
+ .bss.xNextTaskUnblockTime
                 0x20000cfc        0x4 ./Middlewares/Third_Party/FreeRTOS/Source/tasks.o
- .bss.uxSchedulerSuspended
+ .bss.xIdleTaskHandle
                 0x20000d00        0x4 ./Middlewares/Third_Party/FreeRTOS/Source/tasks.o
+ .bss.uxSchedulerSuspended
+                0x20000d04        0x4 ./Middlewares/Third_Party/FreeRTOS/Source/tasks.o
  .bss.xActiveTimerList1
-                0x20000d04       0x14 ./Middlewares/Third_Party/FreeRTOS/Source/timers.o
+                0x20000d08       0x14 ./Middlewares/Third_Party/FreeRTOS/Source/timers.o
  .bss.xActiveTimerList2
-                0x20000d18       0x14 ./Middlewares/Third_Party/FreeRTOS/Source/timers.o
+                0x20000d1c       0x14 ./Middlewares/Third_Party/FreeRTOS/Source/timers.o
  .bss.pxCurrentTimerList
-                0x20000d2c        0x4 ./Middlewares/Third_Party/FreeRTOS/Source/timers.o
- .bss.pxOverflowTimerList
                 0x20000d30        0x4 ./Middlewares/Third_Party/FreeRTOS/Source/timers.o
- .bss.xTimerQueue
+ .bss.pxOverflowTimerList
                 0x20000d34        0x4 ./Middlewares/Third_Party/FreeRTOS/Source/timers.o
- .bss.xTimerTaskHandle
+ .bss.xTimerQueue
                 0x20000d38        0x4 ./Middlewares/Third_Party/FreeRTOS/Source/timers.o
- .bss.xLastTime.2
+ .bss.xTimerTaskHandle
                 0x20000d3c        0x4 ./Middlewares/Third_Party/FreeRTOS/Source/timers.o
+ .bss.xLastTime.2
+                0x20000d40        0x4 ./Middlewares/Third_Party/FreeRTOS/Source/timers.o
  .bss.ucStaticTimerQueueStorage.1
-                0x20000d40       0xa0 ./Middlewares/Third_Party/FreeRTOS/Source/timers.o
+                0x20000d44       0xa0 ./Middlewares/Third_Party/FreeRTOS/Source/timers.o
  .bss.xStaticTimerQueue.0
-                0x20000de0       0x50 ./Middlewares/Third_Party/FreeRTOS/Source/timers.o
- .bss.ucHeap    0x20000e30      0xc00 ./Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.o
- .bss.xStart    0x20001a30        0x8 ./Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.o
- .bss.pxEnd     0x20001a38        0x4 ./Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.o
+                0x20000de4       0x50 ./Middlewares/Third_Party/FreeRTOS/Source/timers.o
+ .bss.ucHeap    0x20000e34      0xc00 ./Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.o
+ .bss.xStart    0x20001a34        0x8 ./Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.o
+ .bss.pxEnd     0x20001a3c        0x4 ./Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.o
  .bss.xFreeBytesRemaining
-                0x20001a3c        0x4 ./Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.o
- .bss.xMinimumEverFreeBytesRemaining
                 0x20001a40        0x4 ./Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.o
- .bss.xBlockAllocatedBit
+ .bss.xMinimumEverFreeBytesRemaining
                 0x20001a44        0x4 ./Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.o
+ .bss.xBlockAllocatedBit
+                0x20001a48        0x4 ./Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.o
  .bss.btn_state
-                0x20001a48        0x4 ./Software/Button_logic/Button.o
-                0x20001a48                btn_state
- .bss.blink     0x20001a4c        0x4 ./Software/Inter_led_btn/Inter_led_btn.o
-                0x20001a4c                blink
+                0x20001a4c        0x4 ./Software/Button_logic/Button.o
+                0x20001a4c                btn_state
+ .bss.blink     0x20001a50        0x4 ./Software/Inter_led_btn/Inter_led_btn.o
+                0x20001a50                blink
  *(COMMON)
-                0x20001a50                        . = ALIGN (0x4)
-                0x20001a50                        _ebss = .
-                0x20001a50                        __bss_end__ = _ebss
+                0x20001a54                        . = ALIGN (0x4)
+                0x20001a54                        _ebss = .
+                0x20001a54                        __bss_end__ = _ebss
 
 ._user_heap_stack
-                0x20001a50      0x600 load address 0x08004d5c
-                0x20001a50                        . = ALIGN (0x8)
+                0x20001a54      0x604 load address 0x08004d88
+                0x20001a58                        . = ALIGN (0x8)
+ *fill*         0x20001a54        0x4 
                 [!provide]                        PROVIDE (end = .)
-                0x20001a50                        PROVIDE (_end = .)
-                0x20001c50                        . = (. + _Min_Heap_Size)
- *fill*         0x20001a50      0x200 
-                0x20002050                        . = (. + _Min_Stack_Size)
- *fill*         0x20001c50      0x400 
-                0x20002050                        . = ALIGN (0x8)
+                0x20001a58                        PROVIDE (_end = .)
+                0x20001c58                        . = (. + _Min_Heap_Size)
+ *fill*         0x20001a58      0x200 
+                0x20002058                        . = (. + _Min_Stack_Size)
+ *fill*         0x20001c58      0x400 
+                0x20002058                        . = ALIGN (0x8)
 
 /DISCARD/
  libc.a(*)
@@ -5583,7 +5604,7 @@ LOAD D:/BlueStreamLine/stm32cubeIDE/STM32CubeIDE_2.2.0/STM32CubeIDE/plugins/com.
 LOAD D:/BlueStreamLine/stm32cubeIDE/STM32CubeIDE_2.2.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libm.a
 LOAD D:/BlueStreamLine/stm32cubeIDE/STM32CubeIDE_2.2.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v6-m/nofp\libgcc.a
 
-.debug_info     0x00000000    0x14a92
+.debug_info     0x00000000    0x14b11
  .debug_info    0x00000000      0x3e7 ./Core/Src/freertos.o
  .debug_info    0x000003e7      0x32b ./Core/Src/gpio.o
  .debug_info    0x00000712      0x982 ./Core/Src/main.o
@@ -5608,11 +5629,11 @@ LOAD D:/BlueStreamLine/stm32cubeIDE/STM32CubeIDE_2.2.0/STM32CubeIDE/plugins/com.
  .debug_info    0x00012ecb     0x11ca ./Middlewares/Third_Party/FreeRTOS/Source/timers.o
  .debug_info    0x00014095      0x289 ./Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM0/port.o
  .debug_info    0x0001431e      0x309 ./Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.o
- .debug_info    0x00014627      0x1cd ./Software/Button_logic/Button.o
- .debug_info    0x000147f4       0xca ./Software/Inter_led_btn/Inter_led_btn.o
- .debug_info    0x000148be      0x1d4 ./Software/Led_toggle/Led_toggle.o
+ .debug_info    0x00014627      0x1e0 ./Software/Button_logic/Button.o
+ .debug_info    0x00014807       0xca ./Software/Inter_led_btn/Inter_led_btn.o
+ .debug_info    0x000148d1      0x240 ./Software/Led_toggle/Led_toggle.o
 
-.debug_abbrev   0x00000000     0x33a9
+.debug_abbrev   0x00000000     0x33e5
  .debug_abbrev  0x00000000      0x149 ./Core/Src/freertos.o
  .debug_abbrev  0x00000149      0x152 ./Core/Src/gpio.o
  .debug_abbrev  0x0000029b      0x22b ./Core/Src/main.o
@@ -5637,9 +5658,9 @@ LOAD D:/BlueStreamLine/stm32cubeIDE/STM32CubeIDE_2.2.0/STM32CubeIDE/plugins/com.
  .debug_abbrev  0x00002a6f      0x308 ./Middlewares/Third_Party/FreeRTOS/Source/timers.o
  .debug_abbrev  0x00002d77      0x1ea ./Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM0/port.o
  .debug_abbrev  0x00002f61      0x1a1 ./Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.o
- .debug_abbrev  0x00003102      0x11d ./Software/Button_logic/Button.o
- .debug_abbrev  0x0000321f       0x7e ./Software/Inter_led_btn/Inter_led_btn.o
- .debug_abbrev  0x0000329d      0x10c ./Software/Led_toggle/Led_toggle.o
+ .debug_abbrev  0x00003102      0x130 ./Software/Button_logic/Button.o
+ .debug_abbrev  0x00003232       0x7e ./Software/Inter_led_btn/Inter_led_btn.o
+ .debug_abbrev  0x000032b0      0x135 ./Software/Led_toggle/Led_toggle.o
 
 .debug_aranges  0x00000000     0x13a0
  .debug_aranges
@@ -5754,7 +5775,7 @@ LOAD D:/BlueStreamLine/stm32cubeIDE/STM32CubeIDE_2.2.0/STM32CubeIDE/plugins/com.
  .debug_rnglists
                 0x00000f23       0x13 ./Software/Led_toggle/Led_toggle.o
 
-.debug_macro    0x00000000    0x1d066
+.debug_macro    0x00000000    0x1d0d9
  .debug_macro   0x00000000      0x26f ./Core/Src/freertos.o
  .debug_macro   0x0000026f      0xaae ./Core/Src/freertos.o
  .debug_macro   0x00000d1d      0x190 ./Core/Src/freertos.o
@@ -5841,9 +5862,9 @@ LOAD D:/BlueStreamLine/stm32cubeIDE/STM32CubeIDE_2.2.0/STM32CubeIDE/plugins/com.
  .debug_macro   0x0001c934      0x1ae ./Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.o
  .debug_macro   0x0001cae2      0x1da ./Software/Button_logic/Button.o
  .debug_macro   0x0001ccbc      0x1d0 ./Software/Inter_led_btn/Inter_led_btn.o
- .debug_macro   0x0001ce8c      0x1da ./Software/Led_toggle/Led_toggle.o
+ .debug_macro   0x0001ce8c      0x24d ./Software/Led_toggle/Led_toggle.o
 
-.debug_line     0x00000000    0x18578
+.debug_line     0x00000000    0x186db
  .debug_line    0x00000000      0x964 ./Core/Src/freertos.o
  .debug_line    0x00000964      0x761 ./Core/Src/gpio.o
  .debug_line    0x000010c5      0x9bd ./Core/Src/main.o
@@ -5868,39 +5889,39 @@ LOAD D:/BlueStreamLine/stm32cubeIDE/STM32CubeIDE_2.2.0/STM32CubeIDE/plugins/com.
  .debug_line    0x0001526d      0xc60 ./Middlewares/Third_Party/FreeRTOS/Source/timers.o
  .debug_line    0x00015ecd      0x6db ./Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM0/port.o
  .debug_line    0x000165a8      0x900 ./Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.o
- .debug_line    0x00016ea8      0x7af ./Software/Button_logic/Button.o
- .debug_line    0x00017657      0x777 ./Software/Inter_led_btn/Inter_led_btn.o
- .debug_line    0x00017dce      0x7aa ./Software/Led_toggle/Led_toggle.o
+ .debug_line    0x00016ea8      0x7bc ./Software/Button_logic/Button.o
+ .debug_line    0x00017664      0x777 ./Software/Inter_led_btn/Inter_led_btn.o
+ .debug_line    0x00017ddb      0x900 ./Software/Led_toggle/Led_toggle.o
 
-.debug_str      0x00000000    0xb19a7
- .debug_str     0x00000000    0xb19a7 ./Core/Src/freertos.o
+.debug_str      0x00000000    0xb19ac
+ .debug_str     0x00000000    0xb19ac ./Core/Src/freertos.o
                               0xa627f (size before relaxing)
- .debug_str     0x000b19a7    0xa1b99 ./Core/Src/gpio.o
- .debug_str     0x000b19a7    0xa580c ./Core/Src/main.o
- .debug_str     0x000b19a7    0xa1ccd ./Core/Src/stm32f0xx_hal_msp.o
- .debug_str     0x000b19a7    0xa224a ./Core/Src/stm32f0xx_hal_timebase_tim.o
- .debug_str     0x000b19a7    0xa1f84 ./Core/Src/stm32f0xx_it.o
- .debug_str     0x000b19a7    0xa1a7d ./Core/Src/system_stm32f0xx.o
- .debug_str     0x000b19a7    0xa2031 ./Core/Src/usart.o
- .debug_str     0x000b19a7       0x6b ./Core/Startup/startup_stm32f091rctx.o
- .debug_str     0x000b19a7    0xa206d ./Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal.o
- .debug_str     0x000b19a7    0xa1e5e ./Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_cortex.o
- .debug_str     0x000b19a7    0xa1c33 ./Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_gpio.o
- .debug_str     0x000b19a7    0xa1ec4 ./Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_rcc.o
- .debug_str     0x000b19a7    0xa1e60 ./Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_rcc_ex.o
- .debug_str     0x000b19a7    0xa2ea3 ./Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_tim.o
- .debug_str     0x000b19a7    0xa26af ./Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_tim_ex.o
- .debug_str     0x000b19a7    0xa27f1 ./Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_uart.o
- .debug_str     0x000b19a7     0xe295 ./Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.o
- .debug_str     0x000b19a7     0xa4f7 ./Middlewares/Third_Party/FreeRTOS/Source/list.o
- .debug_str     0x000b19a7     0xbeaf ./Middlewares/Third_Party/FreeRTOS/Source/queue.o
- .debug_str     0x000b19a7     0xca13 ./Middlewares/Third_Party/FreeRTOS/Source/tasks.o
- .debug_str     0x000b19a7     0xc3b2 ./Middlewares/Third_Party/FreeRTOS/Source/timers.o
- .debug_str     0x000b19a7     0x7c89 ./Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM0/port.o
- .debug_str     0x000b19a7     0xac11 ./Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.o
- .debug_str     0x000b19a7    0xa1a76 ./Software/Button_logic/Button.o
- .debug_str     0x000b19a7    0xa19f1 ./Software/Inter_led_btn/Inter_led_btn.o
- .debug_str     0x000b19a7    0xa1a80 ./Software/Led_toggle/Led_toggle.o
+ .debug_str     0x000b19ac    0xa1b99 ./Core/Src/gpio.o
+ .debug_str     0x000b19ac    0xa580c ./Core/Src/main.o
+ .debug_str     0x000b19ac    0xa1ccd ./Core/Src/stm32f0xx_hal_msp.o
+ .debug_str     0x000b19ac    0xa224a ./Core/Src/stm32f0xx_hal_timebase_tim.o
+ .debug_str     0x000b19ac    0xa1f84 ./Core/Src/stm32f0xx_it.o
+ .debug_str     0x000b19ac    0xa1a7d ./Core/Src/system_stm32f0xx.o
+ .debug_str     0x000b19ac    0xa2031 ./Core/Src/usart.o
+ .debug_str     0x000b19ac       0x6b ./Core/Startup/startup_stm32f091rctx.o
+ .debug_str     0x000b19ac    0xa206d ./Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal.o
+ .debug_str     0x000b19ac    0xa1e5e ./Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_cortex.o
+ .debug_str     0x000b19ac    0xa1c33 ./Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_gpio.o
+ .debug_str     0x000b19ac    0xa1ec4 ./Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_rcc.o
+ .debug_str     0x000b19ac    0xa1e60 ./Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_rcc_ex.o
+ .debug_str     0x000b19ac    0xa2ea3 ./Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_tim.o
+ .debug_str     0x000b19ac    0xa26af ./Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_tim_ex.o
+ .debug_str     0x000b19ac    0xa27f1 ./Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_uart.o
+ .debug_str     0x000b19ac     0xe295 ./Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.o
+ .debug_str     0x000b19ac     0xa4f7 ./Middlewares/Third_Party/FreeRTOS/Source/list.o
+ .debug_str     0x000b19ac     0xbeaf ./Middlewares/Third_Party/FreeRTOS/Source/queue.o
+ .debug_str     0x000b19ac     0xca13 ./Middlewares/Third_Party/FreeRTOS/Source/tasks.o
+ .debug_str     0x000b19ac     0xc3b2 ./Middlewares/Third_Party/FreeRTOS/Source/timers.o
+ .debug_str     0x000b19ac     0x7c89 ./Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM0/port.o
+ .debug_str     0x000b19ac     0xac11 ./Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.o
+ .debug_str     0x000b19ac    0xa1a85 ./Software/Button_logic/Button.o
+ .debug_str     0x000b19ac    0xa19f1 ./Software/Inter_led_btn/Inter_led_btn.o
+ .debug_str     0x000b19ac    0xa5032 ./Software/Led_toggle/Led_toggle.o
 
 .comment        0x00000000       0x43
  .comment       0x00000000       0x43 ./Core/Src/freertos.o

@@ -5,47 +5,47 @@ Sections:
 Idx Name          Size      VMA       LMA       File off  Algn
   0 .isr_vector   000000bc  08000000  08000000  00001000  2**0
                   CONTENTS, ALLOC, LOAD, READONLY, DATA
-  1 .text         00004bb0  080000c0  080000c0  000010c0  2**4
+  1 .text         00004bd8  080000c0  080000c0  000010c0  2**4
                   CONTENTS, ALLOC, LOAD, READONLY, CODE
-  2 .rodata       000000d4  08004c70  08004c70  00005c70  2**2
+  2 .rodata       000000d4  08004c98  08004c98  00005c98  2**2
                   CONTENTS, ALLOC, LOAD, READONLY, DATA
-  3 .ARM.extab    00000000  08004d44  08004d44  00006010  2**0
+  3 .ARM.extab    00000000  08004d6c  08004d6c  00006014  2**0
                   CONTENTS, READONLY
-  4 .ARM          00000000  08004d44  08004d44  00006010  2**0
+  4 .ARM          00000000  08004d6c  08004d6c  00006014  2**0
                   CONTENTS, READONLY
-  5 .preinit_array 00000000  08004d44  08004d44  00006010  2**0
+  5 .preinit_array 00000000  08004d6c  08004d6c  00006014  2**0
                   CONTENTS, ALLOC, LOAD, DATA
-  6 .init_array   00000004  08004d44  08004d44  00005d44  2**2
+  6 .init_array   00000004  08004d6c  08004d6c  00005d6c  2**2
                   CONTENTS, ALLOC, LOAD, READONLY, DATA
-  7 .fini_array   00000004  08004d48  08004d48  00005d48  2**2
+  7 .fini_array   00000004  08004d70  08004d70  00005d70  2**2
                   CONTENTS, ALLOC, LOAD, READONLY, DATA
-  8 .data         00000010  20000000  08004d4c  00006000  2**2
+  8 .data         00000014  20000000  08004d74  00006000  2**2
                   CONTENTS, ALLOC, LOAD, DATA
-  9 .bss          00001a40  20000010  08004d5c  00006010  2**2
+  9 .bss          00001a40  20000014  08004d88  00006014  2**2
                   ALLOC
- 10 ._user_heap_stack 00000600  20001a50  08004d5c  00006a50  2**0
+ 10 ._user_heap_stack 00000604  20001a54  08004d88  00006a54  2**0
                   ALLOC
- 11 .ARM.attributes 00000028  00000000  00000000  00006010  2**0
+ 11 .ARM.attributes 00000028  00000000  00000000  00006014  2**0
                   CONTENTS, READONLY
- 12 .debug_info   00014a92  00000000  00000000  00006038  2**0
+ 12 .debug_info   00014b11  00000000  00000000  0000603c  2**0
                   CONTENTS, READONLY, DEBUGGING, OCTETS
- 13 .debug_abbrev 000033a9  00000000  00000000  0001aaca  2**0
+ 13 .debug_abbrev 000033e5  00000000  00000000  0001ab4d  2**0
                   CONTENTS, READONLY, DEBUGGING, OCTETS
- 14 .debug_aranges 000013a0  00000000  00000000  0001de78  2**3
+ 14 .debug_aranges 000013a0  00000000  00000000  0001df38  2**3
                   CONTENTS, READONLY, DEBUGGING, OCTETS
- 15 .debug_rnglists 00000f36  00000000  00000000  0001f218  2**0
+ 15 .debug_rnglists 00000f36  00000000  00000000  0001f2d8  2**0
                   CONTENTS, READONLY, DEBUGGING, OCTETS
- 16 .debug_macro  0001d066  00000000  00000000  0002014e  2**0
+ 16 .debug_macro  0001d0d9  00000000  00000000  0002020e  2**0
                   CONTENTS, READONLY, DEBUGGING, OCTETS
- 17 .debug_line   00018578  00000000  00000000  0003d1b4  2**0
+ 17 .debug_line   000186db  00000000  00000000  0003d2e7  2**0
                   CONTENTS, READONLY, DEBUGGING, OCTETS
- 18 .debug_str    000b19a7  00000000  00000000  0005572c  2**0
+ 18 .debug_str    000b19ac  00000000  00000000  000559c2  2**0
                   CONTENTS, READONLY, DEBUGGING, OCTETS
- 19 .comment      00000043  00000000  00000000  001070d3  2**0
+ 19 .comment      00000043  00000000  00000000  0010736e  2**0
                   CONTENTS, READONLY
- 20 .debug_frame  00004538  00000000  00000000  00107118  2**2
+ 20 .debug_frame  00004538  00000000  00000000  001073b4  2**2
                   CONTENTS, READONLY, DEBUGGING, OCTETS
- 21 .debug_line_str 0000004f  00000000  00000000  0010b650  2**0
+ 21 .debug_line_str 0000004f  00000000  00000000  0010b8ec  2**0
                   CONTENTS, READONLY, DEBUGGING, OCTETS
 
 Disassembly of section .text:
@@ -65,9 +65,9 @@ Disassembly of section .text:
  80000d6:	2301      	movs	r3, #1
  80000d8:	7023      	strb	r3, [r4, #0]
  80000da:	bd10      	pop	{r4, pc}
- 80000dc:	20000010 	.word	0x20000010
+ 80000dc:	20000014 	.word	0x20000014
  80000e0:	00000000 	.word	0x00000000
- 80000e4:	08004c58 	.word	0x08004c58
+ 80000e4:	08004c80 	.word	0x08004c80
 
 080000e8 <frame_dummy>:
  80000e8:	4b04      	ldr	r3, [pc, #16]	@ (80000fc <frame_dummy+0x14>)
@@ -81,8 +81,8 @@ Disassembly of section .text:
  80000f8:	bd10      	pop	{r4, pc}
  80000fa:	46c0      	nop			@ (mov r8, r8)
  80000fc:	00000000 	.word	0x00000000
- 8000100:	20000014 	.word	0x20000014
- 8000104:	08004c58 	.word	0x08004c58
+ 8000100:	20000018 	.word	0x20000018
+ 8000104:	08004c80 	.word	0x08004c80
 
 08000108 <__udivsi3>:
  8000108:	2200      	movs	r2, #0
@@ -273,12 +273,12 @@ void MX_FREERTOS_Init(void) {
  800024a:	46bd      	mov	sp, r7
  800024c:	bd80      	pop	{r7, pc}
  800024e:	46c0      	nop			@ (mov r8, r8)
- 8000250:	08004c9c 	.word	0x08004c9c
+ 8000250:	08004cc4 	.word	0x08004cc4
  8000254:	08000269 	.word	0x08000269
- 8000258:	2000002c 	.word	0x2000002c
- 800025c:	08004cc0 	.word	0x08004cc0
+ 8000258:	20000030 	.word	0x20000030
+ 800025c:	08004ce8 	.word	0x08004ce8
  8000260:	0800027f 	.word	0x0800027f
- 8000264:	20000030 	.word	0x20000030
+ 8000264:	20000034 	.word	0x20000034
 
 08000268 <StartButtonTask>:
   * @param  argument: Not used
@@ -320,7 +320,7 @@ void StartLedTask(void *argument)
   for(;;)
   {
 	  LedTask();
- 8000286:	f004 fc91 	bl	8004bac <LedTask>
+ 8000286:	f004 fc9b 	bl	8004bc0 <LedTask>
     osDelay(10);
  800028a:	200a      	movs	r0, #10
  800028c:	f002 fb08 	bl	80028a0 <osDelay>
@@ -346,7 +346,7 @@ void MX_GPIO_Init(void)
  80002a0:	2314      	movs	r3, #20
  80002a2:	001a      	movs	r2, r3
  80002a4:	2100      	movs	r1, #0
- 80002a6:	f004 fca1 	bl	8004bec <memset>
+ 80002a6:	f004 fcb5 	bl	8004c14 <memset>
 
   /* GPIO Ports Clock Enable */
   __HAL_RCC_GPIOC_CLK_ENABLE();
@@ -562,7 +562,7 @@ void SystemClock_Config(void)
  80003c4:	2334      	movs	r3, #52	@ 0x34
  80003c6:	001a      	movs	r2, r3
  80003c8:	2100      	movs	r1, #0
- 80003ca:	f004 fc0f 	bl	8004bec <memset>
+ 80003ca:	f004 fc23 	bl	8004c14 <memset>
   RCC_ClkInitTypeDef RCC_ClkInitStruct = {0};
  80003ce:	231c      	movs	r3, #28
  80003d0:	18fb      	adds	r3, r7, r3
@@ -570,14 +570,14 @@ void SystemClock_Config(void)
  80003d4:	2310      	movs	r3, #16
  80003d6:	001a      	movs	r2, r3
  80003d8:	2100      	movs	r1, #0
- 80003da:	f004 fc07 	bl	8004bec <memset>
+ 80003da:	f004 fc1b 	bl	8004c14 <memset>
   RCC_PeriphCLKInitTypeDef PeriphClkInit = {0};
  80003de:	003b      	movs	r3, r7
  80003e0:	0018      	movs	r0, r3
  80003e2:	231c      	movs	r3, #28
  80003e4:	001a      	movs	r2, r3
  80003e6:	2100      	movs	r1, #0
- 80003e8:	f004 fc00 	bl	8004bec <memset>
+ 80003e8:	f004 fc14 	bl	8004c14 <memset>
 
   /** Initializes the RCC Oscillators according to the specified parameters
   * in the RCC_OscInitTypeDef structure.
@@ -994,7 +994,7 @@ HAL_StatusTypeDef HAL_InitTick(uint32_t TickPriority)
  80005ee:	bdb0      	pop	{r4, r5, r7, pc}
  80005f0:	40021000 	.word	0x40021000
  80005f4:	000f4240 	.word	0x000f4240
- 80005f8:	20000034 	.word	0x20000034
+ 80005f8:	20000038 	.word	0x20000038
  80005fc:	40001000 	.word	0x40001000
  8000600:	000003e7 	.word	0x000003e7
  8000604:	20000004 	.word	0x20000004
@@ -1056,7 +1056,7 @@ void TIM6_DAC_IRQHandler(void)
  8000626:	46bd      	mov	sp, r7
  8000628:	bd80      	pop	{r7, pc}
  800062a:	46c0      	nop			@ (mov r8, r8)
- 800062c:	20000034 	.word	0x20000034
+ 800062c:	20000038 	.word	0x20000038
 
 08000630 <SystemInit>:
   * @brief  Setup the microcontroller system
@@ -1151,7 +1151,7 @@ void MX_USART2_UART_Init(void)
  800068e:	46c0      	nop			@ (mov r8, r8)
  8000690:	46bd      	mov	sp, r7
  8000692:	bd80      	pop	{r7, pc}
- 8000694:	2000007c 	.word	0x2000007c
+ 8000694:	20000080 	.word	0x20000080
  8000698:	40004400 	.word	0x40004400
 
 0800069c <HAL_UART_MspInit>:
@@ -1170,7 +1170,7 @@ void HAL_UART_MspInit(UART_HandleTypeDef* uartHandle)
  80006aa:	2314      	movs	r3, #20
  80006ac:	001a      	movs	r2, r3
  80006ae:	2100      	movs	r1, #0
- 80006b0:	f004 fa9c 	bl	8004bec <memset>
+ 80006b0:	f004 fab0 	bl	8004c14 <memset>
   if(uartHandle->Instance==USART2)
  80006b4:	687b      	ldr	r3, [r7, #4]
  80006b6:	681b      	ldr	r3, [r3, #0]
@@ -1333,7 +1333,7 @@ LoopFillZerobss:
 
 /* Call static constructors */
   bl __libc_init_array
- 8000762:	f004 fa4b 	bl	8004bfc <__libc_init_array>
+ 8000762:	f004 fa5f 	bl	8004c24 <__libc_init_array>
 /* Call the application's entry point.*/
   bl main
  8000766:	f7ff fe15 	bl	8000394 <main>
@@ -1348,13 +1348,13 @@ LoopForever:
   ldr r0, =_sdata
  8000770:	20000000 	.word	0x20000000
   ldr r1, =_edata
- 8000774:	20000010 	.word	0x20000010
+ 8000774:	20000014 	.word	0x20000014
   ldr r2, =_sidata
- 8000778:	08004d4c 	.word	0x08004d4c
+ 8000778:	08004d74 	.word	0x08004d74
   ldr r2, =_sbss
- 800077c:	20000010 	.word	0x20000010
+ 800077c:	20000014 	.word	0x20000014
   ldr r4, =_ebss
- 8000780:	20001a50 	.word	0x20001a50
+ 8000780:	20001a54 	.word	0x20001a54
 
 08000784 <ADC1_COMP_IRQHandler>:
  * @retval : None
@@ -1430,7 +1430,7 @@ __weak void HAL_IncTick(void)
  80007c8:	bd80      	pop	{r7, pc}
  80007ca:	46c0      	nop			@ (mov r8, r8)
  80007cc:	20000008 	.word	0x20000008
- 80007d0:	20000104 	.word	0x20000104
+ 80007d0:	20000108 	.word	0x20000108
 
 080007d4 <HAL_GetTick>:
   * @note   This function is declared as __weak  to be overwritten  in case of other 
@@ -1449,7 +1449,7 @@ __weak uint32_t HAL_GetTick(void)
  80007de:	46bd      	mov	sp, r7
  80007e0:	bd80      	pop	{r7, pc}
  80007e2:	46c0      	nop			@ (mov r8, r8)
- 80007e4:	20000104 	.word	0x20000104
+ 80007e4:	20000108 	.word	0x20000108
 
 080007e8 <__NVIC_EnableIRQ>:
   \details Enables a device specific interrupt in the NVIC interrupt controller.
@@ -3985,7 +3985,7 @@ HAL_StatusTypeDef HAL_RCC_ClockConfig(RCC_ClkInitTypeDef  *RCC_ClkInitStruct, ui
  800158c:	40021000 	.word	0x40021000
  8001590:	00001388 	.word	0x00001388
  8001594:	fffff8ff 	.word	0xfffff8ff
- 8001598:	08004ce4 	.word	0x08004ce4
+ 8001598:	08004d0c 	.word	0x08004d0c
  800159c:	20000000 	.word	0x20000000
 
 080015a0 <HAL_RCC_GetSysClockFreq>:
@@ -4160,8 +4160,8 @@ uint32_t HAL_RCC_GetSysClockFreq(void)
  800166e:	46c0      	nop			@ (mov r8, r8)
  8001670:	40021000 	.word	0x40021000
  8001674:	007a1200 	.word	0x007a1200
- 8001678:	08004cfc 	.word	0x08004cfc
- 800167c:	08004d0c 	.word	0x08004d0c
+ 8001678:	08004d24 	.word	0x08004d24
+ 800167c:	08004d34 	.word	0x08004d34
  8001680:	02dc6c00 	.word	0x02dc6c00
 
 08001684 <HAL_RCC_GetHCLKFreq>:
@@ -4211,7 +4211,7 @@ uint32_t HAL_RCC_GetPCLK1Freq(void)
  80016b8:	bd80      	pop	{r7, pc}
  80016ba:	46c0      	nop			@ (mov r8, r8)
  80016bc:	40021000 	.word	0x40021000
- 80016c0:	08004cf4 	.word	0x08004cf4
+ 80016c0:	08004d1c 	.word	0x08004d1c
 
 080016c4 <HAL_RCC_GetClockConfig>:
   * contains the current clock configuration.
@@ -7255,7 +7255,7 @@ osStatus_t osKernelInitialize (void) {
  80026ea:	b004      	add	sp, #16
  80026ec:	bd80      	pop	{r7, pc}
  80026ee:	46c0      	nop			@ (mov r8, r8)
- 80026f0:	20000108 	.word	0x20000108
+ 80026f0:	2000010c 	.word	0x2000010c
 
 080026f4 <osKernelStart>:
   }
@@ -7326,7 +7326,7 @@ osStatus_t osKernelStart (void) {
  8002746:	b004      	add	sp, #16
  8002748:	bd80      	pop	{r7, pc}
  800274a:	46c0      	nop			@ (mov r8, r8)
- 800274c:	20000108 	.word	0x20000108
+ 800274c:	2000010c 	.word	0x2000010c
 
 08002750 <osThreadNew>:
   return (configCPU_CLOCK_HZ);
@@ -7566,7 +7566,7 @@ osThreadId_t osThreadNew (osThreadFunc_t func, void *argument, const osThreadAtt
  8002896:	b00c      	add	sp, #48	@ 0x30
  8002898:	bdb0      	pop	{r4, r5, r7, pc}
  800289a:	46c0      	nop			@ (mov r8, r8)
- 800289c:	20000108 	.word	0x20000108
+ 800289c:	2000010c 	.word	0x2000010c
 
 080028a0 <osDelay>:
 
@@ -7629,7 +7629,7 @@ osStatus_t osDelay (uint32_t ticks) {
  80028e6:	46bd      	mov	sp, r7
  80028e8:	b006      	add	sp, #24
  80028ea:	bd80      	pop	{r7, pc}
- 80028ec:	20000108 	.word	0x20000108
+ 80028ec:	2000010c 	.word	0x2000010c
 
 080028f0 <vApplicationGetIdleTaskMemory>:
 
@@ -7662,8 +7662,8 @@ void vApplicationGetIdleTaskMemory (StaticTask_t **ppxIdleTaskTCBBuffer, StackTy
  8002912:	b004      	add	sp, #16
  8002914:	bd80      	pop	{r7, pc}
  8002916:	46c0      	nop			@ (mov r8, r8)
- 8002918:	2000010c 	.word	0x2000010c
- 800291c:	20000168 	.word	0x20000168
+ 8002918:	20000110 	.word	0x20000110
+ 800291c:	2000016c 	.word	0x2000016c
 
 08002920 <vApplicationGetTimerTaskMemory>:
 
@@ -7696,8 +7696,8 @@ void vApplicationGetTimerTaskMemory (StaticTask_t **ppxTimerTaskTCBBuffer, Stack
  8002942:	46bd      	mov	sp, r7
  8002944:	b004      	add	sp, #16
  8002946:	bd80      	pop	{r7, pc}
- 8002948:	20000368 	.word	0x20000368
- 800294c:	200003c4 	.word	0x200003c4
+ 8002948:	2000036c 	.word	0x2000036c
+ 800294c:	200003c8 	.word	0x200003c8
 
 08002950 <vListInitialise>:
 /*-----------------------------------------------------------
@@ -9192,7 +9192,7 @@ UBaseType_t uxMessagesWaiting;
  800306a:	6c1a      	ldr	r2, [r3, #64]	@ 0x40
  800306c:	68bb      	ldr	r3, [r7, #8]
  800306e:	0019      	movs	r1, r3
- 8003070:	f001 fde8 	bl	8004c44 <memcpy>
+ 8003070:	f001 fdfc 	bl	8004c6c <memcpy>
 		pxQueue->pcWriteTo += pxQueue->uxItemSize;
  8003074:	68fb      	ldr	r3, [r7, #12]
  8003076:	689a      	ldr	r2, [r3, #8]
@@ -9227,7 +9227,7 @@ UBaseType_t uxMessagesWaiting;
  800309e:	6c1a      	ldr	r2, [r3, #64]	@ 0x40
  80030a0:	68bb      	ldr	r3, [r7, #8]
  80030a2:	0019      	movs	r1, r3
- 80030a4:	f001 fdce 	bl	8004c44 <memcpy>
+ 80030a4:	f001 fde2 	bl	8004c6c <memcpy>
 		pxQueue->u.pcReadFrom -= pxQueue->uxItemSize;
  80030a8:	68fb      	ldr	r3, [r7, #12]
  80030aa:	68da      	ldr	r2, [r3, #12]
@@ -9345,7 +9345,7 @@ static void prvCopyDataFromQueue( Queue_t * const pxQueue, void * const pvBuffer
  8003132:	6c1a      	ldr	r2, [r3, #64]	@ 0x40
  8003134:	683b      	ldr	r3, [r7, #0]
  8003136:	0018      	movs	r0, r3
- 8003138:	f001 fd84 	bl	8004c44 <memcpy>
+ 8003138:	f001 fd98 	bl	8004c6c <memcpy>
 	}
 }
  800313c:	46c0      	nop			@ (mov r8, r8)
@@ -9668,7 +9668,7 @@ BaseType_t xReturn;
  80032a2:	46bd      	mov	sp, r7
  80032a4:	b004      	add	sp, #16
  80032a6:	bd80      	pop	{r7, pc}
- 80032a8:	200007c4 	.word	0x200007c4
+ 80032a8:	200007c8 	.word	0x200007c8
 
 080032ac <vQueueWaitForMessageRestricted>:
 /*-----------------------------------------------------------*/
@@ -10018,7 +10018,7 @@ BaseType_t xReturn;
  800344c:	009b      	lsls	r3, r3, #2
  800344e:	001a      	movs	r2, r3
  8003450:	21a5      	movs	r1, #165	@ 0xa5
- 8003452:	f001 fbcb 	bl	8004bec <memset>
+ 8003452:	f001 fbdf 	bl	8004c14 <memset>
 	grows from high memory to low (as per the 80x86) or vice versa.
 	portSTACK_GROWTH is used to make the result positive or negative as required
 	by the port. */
@@ -10372,12 +10372,12 @@ static void prvAddNewTaskToReadyList( TCB_t *pxNewTCB )
  80035ee:	b002      	add	sp, #8
  80035f0:	bd80      	pop	{r7, pc}
  80035f2:	46c0      	nop			@ (mov r8, r8)
- 80035f4:	20000cd8 	.word	0x20000cd8
- 80035f8:	20000804 	.word	0x20000804
- 80035fc:	20000ce4 	.word	0x20000ce4
- 8003600:	20000cf4 	.word	0x20000cf4
- 8003604:	20000ce0 	.word	0x20000ce0
- 8003608:	20000808 	.word	0x20000808
+ 80035f4:	20000cdc 	.word	0x20000cdc
+ 80035f8:	20000808 	.word	0x20000808
+ 80035fc:	20000ce8 	.word	0x20000ce8
+ 8003600:	20000cf8 	.word	0x20000cf8
+ 8003604:	20000ce4 	.word	0x20000ce4
+ 8003608:	2000080c 	.word	0x2000080c
 
 0800360c <vTaskDelay>:
 /*-----------------------------------------------------------*/
@@ -10447,7 +10447,7 @@ static void prvAddNewTaskToReadyList( TCB_t *pxNewTCB )
  800364e:	46bd      	mov	sp, r7
  8003650:	b004      	add	sp, #16
  8003652:	bd80      	pop	{r7, pc}
- 8003654:	20000d00 	.word	0x20000d00
+ 8003654:	20000d04 	.word	0x20000d04
 
 08003658 <vTaskStartScheduler>:
 
@@ -10593,12 +10593,12 @@ BaseType_t xReturn;
  80036e6:	b005      	add	sp, #20
  80036e8:	bd90      	pop	{r4, r7, pc}
  80036ea:	46c0      	nop			@ (mov r8, r8)
- 80036ec:	08004c84 	.word	0x08004c84
+ 80036ec:	08004cac 	.word	0x08004cac
  80036f0:	08003c8d 	.word	0x08003c8d
- 80036f4:	20000cfc 	.word	0x20000cfc
- 80036f8:	20000cf8 	.word	0x20000cf8
- 80036fc:	20000ce4 	.word	0x20000ce4
- 8003700:	20000cdc 	.word	0x20000cdc
+ 80036f4:	20000d00 	.word	0x20000d00
+ 80036f8:	20000cfc 	.word	0x20000cfc
+ 80036fc:	20000ce8 	.word	0x20000ce8
+ 8003700:	20000ce0 	.word	0x20000ce0
 
 08003704 <vTaskSuspendAll>:
 	vPortEndScheduler();
@@ -10623,7 +10623,7 @@ void vTaskSuspendAll( void )
  8003712:	46c0      	nop			@ (mov r8, r8)
  8003714:	46bd      	mov	sp, r7
  8003716:	bd80      	pop	{r7, pc}
- 8003718:	20000d00 	.word	0x20000d00
+ 8003718:	20000d04 	.word	0x20000d04
 
 0800371c <xTaskResumeAll>:
 
@@ -10839,14 +10839,14 @@ BaseType_t xAlreadyYielded = pdFALSE;
  800380e:	46bd      	mov	sp, r7
  8003810:	b004      	add	sp, #16
  8003812:	bd80      	pop	{r7, pc}
- 8003814:	20000d00 	.word	0x20000d00
- 8003818:	20000cd8 	.word	0x20000cd8
- 800381c:	20000c98 	.word	0x20000c98
- 8003820:	20000ce0 	.word	0x20000ce0
- 8003824:	20000808 	.word	0x20000808
- 8003828:	20000804 	.word	0x20000804
- 800382c:	20000cec 	.word	0x20000cec
- 8003830:	20000ce8 	.word	0x20000ce8
+ 8003814:	20000d04 	.word	0x20000d04
+ 8003818:	20000cdc 	.word	0x20000cdc
+ 800381c:	20000c9c 	.word	0x20000c9c
+ 8003820:	20000ce4 	.word	0x20000ce4
+ 8003824:	2000080c 	.word	0x2000080c
+ 8003828:	20000808 	.word	0x20000808
+ 800382c:	20000cf0 	.word	0x20000cf0
+ 8003830:	20000cec 	.word	0x20000cec
 
 08003834 <xTaskGetTickCount>:
 /*-----------------------------------------------------------*/
@@ -10876,7 +10876,7 @@ TickType_t xTicks;
  8003846:	b002      	add	sp, #8
  8003848:	bd80      	pop	{r7, pc}
  800384a:	46c0      	nop			@ (mov r8, r8)
- 800384c:	20000cdc 	.word	0x20000cdc
+ 800384c:	20000ce0 	.word	0x20000ce0
 
 08003850 <xTaskIncrementTick>:
 
@@ -11151,17 +11151,17 @@ BaseType_t xSwitchRequired = pdFALSE;
  800398a:	b006      	add	sp, #24
  800398c:	bd80      	pop	{r7, pc}
  800398e:	46c0      	nop			@ (mov r8, r8)
- 8003990:	20000d00 	.word	0x20000d00
- 8003994:	20000cdc 	.word	0x20000cdc
- 8003998:	20000c90 	.word	0x20000c90
- 800399c:	20000c94 	.word	0x20000c94
- 80039a0:	20000cf0 	.word	0x20000cf0
- 80039a4:	20000cf8 	.word	0x20000cf8
- 80039a8:	20000ce0 	.word	0x20000ce0
- 80039ac:	20000808 	.word	0x20000808
- 80039b0:	20000804 	.word	0x20000804
- 80039b4:	20000ce8 	.word	0x20000ce8
- 80039b8:	20000cec 	.word	0x20000cec
+ 8003990:	20000d04 	.word	0x20000d04
+ 8003994:	20000ce0 	.word	0x20000ce0
+ 8003998:	20000c94 	.word	0x20000c94
+ 800399c:	20000c98 	.word	0x20000c98
+ 80039a0:	20000cf4 	.word	0x20000cf4
+ 80039a4:	20000cfc 	.word	0x20000cfc
+ 80039a8:	20000ce4 	.word	0x20000ce4
+ 80039ac:	2000080c 	.word	0x2000080c
+ 80039b0:	20000808 	.word	0x20000808
+ 80039b4:	20000cec 	.word	0x20000cec
+ 80039b8:	20000cf0 	.word	0x20000cf0
 
 080039bc <vTaskSwitchContext>:
 
@@ -11256,11 +11256,11 @@ void vTaskSwitchContext( void )
  8003a46:	46bd      	mov	sp, r7
  8003a48:	b002      	add	sp, #8
  8003a4a:	bd80      	pop	{r7, pc}
- 8003a4c:	20000d00 	.word	0x20000d00
- 8003a50:	20000cec 	.word	0x20000cec
- 8003a54:	20000ce0 	.word	0x20000ce0
- 8003a58:	20000808 	.word	0x20000808
- 8003a5c:	20000804 	.word	0x20000804
+ 8003a4c:	20000d04 	.word	0x20000d04
+ 8003a50:	20000cf0 	.word	0x20000cf0
+ 8003a54:	20000ce4 	.word	0x20000ce4
+ 8003a58:	2000080c 	.word	0x2000080c
+ 8003a5c:	20000808 	.word	0x20000808
 
 08003a60 <vTaskPlaceOnEventList>:
 /*-----------------------------------------------------------*/
@@ -11305,7 +11305,7 @@ void vTaskPlaceOnEventList( List_t * const pxEventList, const TickType_t xTicksT
  8003a96:	b002      	add	sp, #8
  8003a98:	bd80      	pop	{r7, pc}
  8003a9a:	46c0      	nop			@ (mov r8, r8)
- 8003a9c:	20000804 	.word	0x20000804
+ 8003a9c:	20000808 	.word	0x20000808
 
 08003aa0 <vTaskPlaceOnEventListRestricted>:
 /*-----------------------------------------------------------*/
@@ -11369,7 +11369,7 @@ void vTaskPlaceOnEventList( List_t * const pxEventList, const TickType_t xTicksT
  8003ae6:	b004      	add	sp, #16
  8003ae8:	bd80      	pop	{r7, pc}
  8003aea:	46c0      	nop			@ (mov r8, r8)
- 8003aec:	20000804 	.word	0x20000804
+ 8003aec:	20000808 	.word	0x20000808
 
 08003af0 <xTaskRemoveFromEventList>:
 
@@ -11498,12 +11498,12 @@ BaseType_t xTaskRemoveFromEventList( const List_t * const pxEventList )
  8003b8e:	b004      	add	sp, #16
  8003b90:	bd80      	pop	{r7, pc}
  8003b92:	46c0      	nop			@ (mov r8, r8)
- 8003b94:	20000d00 	.word	0x20000d00
- 8003b98:	20000ce0 	.word	0x20000ce0
- 8003b9c:	20000808 	.word	0x20000808
- 8003ba0:	20000c98 	.word	0x20000c98
- 8003ba4:	20000804 	.word	0x20000804
- 8003ba8:	20000cec 	.word	0x20000cec
+ 8003b94:	20000d04 	.word	0x20000d04
+ 8003b98:	20000ce4 	.word	0x20000ce4
+ 8003b9c:	2000080c 	.word	0x2000080c
+ 8003ba0:	20000c9c 	.word	0x20000c9c
+ 8003ba4:	20000808 	.word	0x20000808
+ 8003ba8:	20000cf0 	.word	0x20000cf0
 
 08003bac <vTaskInternalSetTimeOutState>:
 	taskEXIT_CRITICAL();
@@ -11532,8 +11532,8 @@ void vTaskInternalSetTimeOutState( TimeOut_t * const pxTimeOut )
  8003bc6:	46bd      	mov	sp, r7
  8003bc8:	b002      	add	sp, #8
  8003bca:	bd80      	pop	{r7, pc}
- 8003bcc:	20000cf0 	.word	0x20000cf0
- 8003bd0:	20000cdc 	.word	0x20000cdc
+ 8003bcc:	20000cf4 	.word	0x20000cf4
+ 8003bd0:	20000ce0 	.word	0x20000ce0
 
 08003bd4 <xTaskCheckForTimeOut>:
 /*-----------------------------------------------------------*/
@@ -11665,8 +11665,8 @@ BaseType_t xReturn;
  8003c6a:	46bd      	mov	sp, r7
  8003c6c:	b006      	add	sp, #24
  8003c6e:	bd80      	pop	{r7, pc}
- 8003c70:	20000cdc 	.word	0x20000cdc
- 8003c74:	20000cf0 	.word	0x20000cf0
+ 8003c70:	20000ce0 	.word	0x20000ce0
+ 8003c74:	20000cf4 	.word	0x20000cf4
 
 08003c78 <vTaskMissedYield>:
 /*-----------------------------------------------------------*/
@@ -11683,7 +11683,7 @@ void vTaskMissedYield( void )
  8003c82:	46c0      	nop			@ (mov r8, r8)
  8003c84:	46bd      	mov	sp, r7
  8003c86:	bd80      	pop	{r7, pc}
- 8003c88:	20000cec 	.word	0x20000cec
+ 8003c88:	20000cf0 	.word	0x20000cf0
 
 08003c8c <prvIdleTask>:
  *
@@ -11719,7 +11719,7 @@ static portTASK_FUNCTION( prvIdleTask, pvParameters )
 		prvCheckTasksWaitingTermination();
  8003ca4:	e7f6      	b.n	8003c94 <prvIdleTask+0x8>
  8003ca6:	46c0      	nop			@ (mov r8, r8)
- 8003ca8:	20000808 	.word	0x20000808
+ 8003ca8:	2000080c 	.word	0x2000080c
 
 08003cac <prvInitialiseTaskLists>:
 
@@ -11803,14 +11803,14 @@ UBaseType_t uxPriority;
  8003d0e:	46bd      	mov	sp, r7
  8003d10:	b002      	add	sp, #8
  8003d12:	bd80      	pop	{r7, pc}
- 8003d14:	20000808 	.word	0x20000808
- 8003d18:	20000c68 	.word	0x20000c68
- 8003d1c:	20000c7c 	.word	0x20000c7c
- 8003d20:	20000c98 	.word	0x20000c98
- 8003d24:	20000cac 	.word	0x20000cac
- 8003d28:	20000cc4 	.word	0x20000cc4
- 8003d2c:	20000c90 	.word	0x20000c90
- 8003d30:	20000c94 	.word	0x20000c94
+ 8003d14:	2000080c 	.word	0x2000080c
+ 8003d18:	20000c6c 	.word	0x20000c6c
+ 8003d1c:	20000c80 	.word	0x20000c80
+ 8003d20:	20000c9c 	.word	0x20000c9c
+ 8003d24:	20000cb0 	.word	0x20000cb0
+ 8003d28:	20000cc8 	.word	0x20000cc8
+ 8003d2c:	20000c94 	.word	0x20000c94
+ 8003d30:	20000c98 	.word	0x20000c98
 
 08003d34 <prvCheckTasksWaitingTermination>:
 /*-----------------------------------------------------------*/
@@ -11875,9 +11875,9 @@ static void prvCheckTasksWaitingTermination( void )
  8003d7e:	46bd      	mov	sp, r7
  8003d80:	b002      	add	sp, #8
  8003d82:	bd80      	pop	{r7, pc}
- 8003d84:	20000cac 	.word	0x20000cac
- 8003d88:	20000cd8 	.word	0x20000cd8
- 8003d8c:	20000cc0 	.word	0x20000cc0
+ 8003d84:	20000cb0 	.word	0x20000cb0
+ 8003d88:	20000cdc 	.word	0x20000cdc
+ 8003d8c:	20000cc4 	.word	0x20000cc4
 
 08003d90 <prvDeleteTCB>:
 /*-----------------------------------------------------------*/
@@ -12005,8 +12005,8 @@ TCB_t *pxTCB;
  8003e1e:	b002      	add	sp, #8
  8003e20:	bd80      	pop	{r7, pc}
  8003e22:	46c0      	nop			@ (mov r8, r8)
- 8003e24:	20000c90 	.word	0x20000c90
- 8003e28:	20000cf8 	.word	0x20000cf8
+ 8003e24:	20000c94 	.word	0x20000c94
+ 8003e28:	20000cfc 	.word	0x20000cfc
 
 08003e2c <xTaskGetSchedulerState>:
 /*-----------------------------------------------------------*/
@@ -12059,8 +12059,8 @@ TCB_t *pxTCB;
  8003e56:	46bd      	mov	sp, r7
  8003e58:	b002      	add	sp, #8
  8003e5a:	bd80      	pop	{r7, pc}
- 8003e5c:	20000ce4 	.word	0x20000ce4
- 8003e60:	20000d00 	.word	0x20000d00
+ 8003e5c:	20000ce8 	.word	0x20000ce8
+ 8003e60:	20000d04 	.word	0x20000d04
 
 08003e64 <xTaskPriorityDisinherit>:
 /*-----------------------------------------------------------*/
@@ -12205,9 +12205,9 @@ TCB_t *pxTCB;
  8003f0e:	b004      	add	sp, #16
  8003f10:	bd80      	pop	{r7, pc}
  8003f12:	46c0      	nop			@ (mov r8, r8)
- 8003f14:	20000804 	.word	0x20000804
- 8003f18:	20000ce0 	.word	0x20000ce0
- 8003f1c:	20000808 	.word	0x20000808
+ 8003f14:	20000808 	.word	0x20000808
+ 8003f18:	20000ce4 	.word	0x20000ce4
+ 8003f1c:	2000080c 	.word	0x2000080c
 
 08003f20 <prvAddCurrentTaskToDelayedList>:
 #endif /* configUSE_TASK_NOTIFICATIONS */
@@ -12318,12 +12318,12 @@ const TickType_t xConstTickCount = xTickCount;
  8003faa:	46bd      	mov	sp, r7
  8003fac:	b004      	add	sp, #16
  8003fae:	bd80      	pop	{r7, pc}
- 8003fb0:	20000cdc 	.word	0x20000cdc
- 8003fb4:	20000804 	.word	0x20000804
- 8003fb8:	20000cc4 	.word	0x20000cc4
- 8003fbc:	20000c94 	.word	0x20000c94
- 8003fc0:	20000c90 	.word	0x20000c90
- 8003fc4:	20000cf8 	.word	0x20000cf8
+ 8003fb0:	20000ce0 	.word	0x20000ce0
+ 8003fb4:	20000808 	.word	0x20000808
+ 8003fb8:	20000cc8 	.word	0x20000cc8
+ 8003fbc:	20000c98 	.word	0x20000c98
+ 8003fc0:	20000c94 	.word	0x20000c94
+ 8003fc4:	20000cfc 	.word	0x20000cfc
 
 08003fc8 <xTimerCreateTimerTask>:
 									TimerCallbackFunction_t pxCallbackFunction,
@@ -12419,10 +12419,10 @@ BaseType_t xReturn = pdFAIL;
  8004032:	b005      	add	sp, #20
  8004034:	bd90      	pop	{r4, r7, pc}
  8004036:	46c0      	nop			@ (mov r8, r8)
- 8004038:	20000d34 	.word	0x20000d34
- 800403c:	08004c8c 	.word	0x08004c8c
+ 8004038:	20000d38 	.word	0x20000d38
+ 800403c:	08004cb4 	.word	0x08004cb4
  8004040:	08004155 	.word	0x08004155
- 8004044:	20000d38 	.word	0x20000d38
+ 8004044:	20000d3c 	.word	0x20000d3c
 
 08004048 <xTimerGenericCommand>:
 	}
@@ -12536,7 +12536,7 @@ DaemonTaskMessage_t xMessage;
  80040d6:	b00b      	add	sp, #44	@ 0x2c
  80040d8:	bd90      	pop	{r4, r7, pc}
  80040da:	46c0      	nop			@ (mov r8, r8)
- 80040dc:	20000d34 	.word	0x20000d34
+ 80040dc:	20000d38 	.word	0x20000d38
 
 080040e0 <prvProcessExpiredTimer>:
 	return pxTimer->pcTimerName;
@@ -12626,7 +12626,7 @@ Timer_t * const pxTimer = ( Timer_t * ) listGET_OWNER_OF_HEAD_ENTRY( pxCurrentTi
  800414a:	b004      	add	sp, #16
  800414c:	bd80      	pop	{r7, pc}
  800414e:	46c0      	nop			@ (mov r8, r8)
- 8004150:	20000d2c 	.word	0x20000d2c
+ 8004150:	20000d30 	.word	0x20000d30
 
 08004154 <prvTimerTask>:
 /*-----------------------------------------------------------*/
@@ -12763,8 +12763,8 @@ BaseType_t xTimerListsWereSwitched;
  80041fe:	b004      	add	sp, #16
  8004200:	bd80      	pop	{r7, pc}
  8004202:	46c0      	nop			@ (mov r8, r8)
- 8004204:	20000d30 	.word	0x20000d30
- 8004208:	20000d34 	.word	0x20000d34
+ 8004204:	20000d34 	.word	0x20000d34
+ 8004208:	20000d38 	.word	0x20000d38
 
 0800420c <prvGetNextExpireTime>:
 /*-----------------------------------------------------------*/
@@ -12819,7 +12819,7 @@ static TickType_t prvGetNextExpireTime( BaseType_t * const pxListWasEmpty )
  8004242:	46bd      	mov	sp, r7
  8004244:	b004      	add	sp, #16
  8004246:	bd80      	pop	{r7, pc}
- 8004248:	20000d2c 	.word	0x20000d2c
+ 8004248:	20000d30 	.word	0x20000d30
 
 0800424c <prvSampleTimeNow>:
 /*-----------------------------------------------------------*/
@@ -12873,7 +12873,7 @@ PRIVILEGED_DATA static TickType_t xLastTime = ( TickType_t ) 0U; /*lint !e956 Va
  8004282:	46bd      	mov	sp, r7
  8004284:	b004      	add	sp, #16
  8004286:	bd80      	pop	{r7, pc}
- 8004288:	20000d3c 	.word	0x20000d3c
+ 8004288:	20000d40 	.word	0x20000d40
 
 0800428c <prvInsertTimerInActiveList>:
 /*-----------------------------------------------------------*/
@@ -12977,8 +12977,8 @@ BaseType_t xProcessTimerNow = pdFALSE;
  8004302:	46bd      	mov	sp, r7
  8004304:	b006      	add	sp, #24
  8004306:	bd80      	pop	{r7, pc}
- 8004308:	20000d30 	.word	0x20000d30
- 800430c:	20000d2c 	.word	0x20000d2c
+ 8004308:	20000d34 	.word	0x20000d34
+ 800430c:	20000d30 	.word	0x20000d30
 
 08004310 <prvProcessReceivedCommands>:
 /*-----------------------------------------------------------*/
@@ -13236,8 +13236,8 @@ TickType_t xTimeNow;
  8004446:	46bd      	mov	sp, r7
  8004448:	b00b      	add	sp, #44	@ 0x2c
  800444a:	bd90      	pop	{r4, r7, pc}
- 800444c:	08004d1c 	.word	0x08004d1c
- 8004450:	20000d34 	.word	0x20000d34
+ 800444c:	08004d44 	.word	0x08004d44
+ 8004450:	20000d38 	.word	0x20000d38
 
 08004454 <prvSwitchTimerLists>:
 /*-----------------------------------------------------------*/
@@ -13375,8 +13375,8 @@ static void prvSwitchTimerLists( void )
  80044fe:	b006      	add	sp, #24
  8004500:	bd80      	pop	{r7, pc}
  8004502:	46c0      	nop			@ (mov r8, r8)
- 8004504:	20000d2c 	.word	0x20000d2c
- 8004508:	20000d30 	.word	0x20000d30
+ 8004504:	20000d30 	.word	0x20000d30
+ 8004508:	20000d34 	.word	0x20000d34
 
 0800450c <prvCheckForValidListAndQueue>:
 /*-----------------------------------------------------------*/
@@ -13459,14 +13459,14 @@ static void prvCheckForValidListAndQueue( void )
  800456a:	46c0      	nop			@ (mov r8, r8)
  800456c:	46bd      	mov	sp, r7
  800456e:	bd80      	pop	{r7, pc}
- 8004570:	20000d34 	.word	0x20000d34
- 8004574:	20000d04 	.word	0x20000d04
- 8004578:	20000d18 	.word	0x20000d18
- 800457c:	20000d2c 	.word	0x20000d2c
- 8004580:	20000d30 	.word	0x20000d30
- 8004584:	20000de0 	.word	0x20000de0
- 8004588:	20000d40 	.word	0x20000d40
- 800458c:	08004c94 	.word	0x08004c94
+ 8004570:	20000d38 	.word	0x20000d38
+ 8004574:	20000d08 	.word	0x20000d08
+ 8004578:	20000d1c 	.word	0x20000d1c
+ 800457c:	20000d30 	.word	0x20000d30
+ 8004580:	20000d34 	.word	0x20000d34
+ 8004584:	20000de4 	.word	0x20000de4
+ 8004588:	20000d44 	.word	0x20000d44
+ 800458c:	08004cbc 	.word	0x08004cbc
 
 08004590 <pxPortInitialiseStack>:
 
@@ -13620,7 +13620,7 @@ void vPortStartFirstTask( void )
  800464e:	46c0      	nop			@ (mov r8, r8)
 
 08004650 <pxCurrentTCBConst2>:
- 8004650:	20000804 	.word	0x20000804
+ 8004650:	20000808 	.word	0x20000808
 	"	bx   r3						\n" /* Finally, jump to the user defined task code. */
 	"								\n"
 	"	.align 4					\n"
@@ -13856,7 +13856,7 @@ void xPortPendSVHandler( void )
  800476e:	46c0      	nop			@ (mov r8, r8)
 
 08004770 <pxCurrentTCBConst>:
- 8004770:	20000804 	.word	0x20000804
+ 8004770:	20000808 	.word	0x20000808
 	"	bx r3								\n"
 	"										\n"
 	"	.align 4							\n"
@@ -14226,11 +14226,11 @@ void *pvReturn = NULL;
  8004926:	46bd      	mov	sp, r7
  8004928:	b006      	add	sp, #24
  800492a:	bd80      	pop	{r7, pc}
- 800492c:	20001a38 	.word	0x20001a38
- 8004930:	20001a44 	.word	0x20001a44
- 8004934:	20001a3c 	.word	0x20001a3c
- 8004938:	20001a30 	.word	0x20001a30
- 800493c:	20001a40 	.word	0x20001a40
+ 800492c:	20001a3c 	.word	0x20001a3c
+ 8004930:	20001a48 	.word	0x20001a48
+ 8004934:	20001a40 	.word	0x20001a40
+ 8004938:	20001a34 	.word	0x20001a34
+ 800493c:	20001a44 	.word	0x20001a44
 
 08004940 <vPortFree>:
 /*-----------------------------------------------------------*/
@@ -14342,8 +14342,8 @@ BlockLink_t *pxLink;
  80049c6:	b004      	add	sp, #16
  80049c8:	bd80      	pop	{r7, pc}
  80049ca:	46c0      	nop			@ (mov r8, r8)
- 80049cc:	20001a44 	.word	0x20001a44
- 80049d0:	20001a3c 	.word	0x20001a3c
+ 80049cc:	20001a48 	.word	0x20001a48
+ 80049d0:	20001a40 	.word	0x20001a40
 
 080049d4 <prvHeapInit>:
 	/* This just exists to keep the linker quiet. */
@@ -14480,12 +14480,12 @@ size_t xTotalHeapSize = configTOTAL_HEAP_SIZE;
  8004a76:	b004      	add	sp, #16
  8004a78:	bd80      	pop	{r7, pc}
  8004a7a:	46c0      	nop			@ (mov r8, r8)
- 8004a7c:	20000e30 	.word	0x20000e30
- 8004a80:	20001a30 	.word	0x20001a30
- 8004a84:	20001a38 	.word	0x20001a38
- 8004a88:	20001a40 	.word	0x20001a40
- 8004a8c:	20001a3c 	.word	0x20001a3c
- 8004a90:	20001a44 	.word	0x20001a44
+ 8004a7c:	20000e34 	.word	0x20000e34
+ 8004a80:	20001a34 	.word	0x20001a34
+ 8004a84:	20001a3c 	.word	0x20001a3c
+ 8004a88:	20001a44 	.word	0x20001a44
+ 8004a8c:	20001a40 	.word	0x20001a40
+ 8004a90:	20001a48 	.word	0x20001a48
 
 08004a94 <prvInsertBlockIntoFreeList>:
 /*-----------------------------------------------------------*/
@@ -14628,201 +14628,231 @@ uint8_t *puc;
  8004b36:	b004      	add	sp, #16
  8004b38:	bd80      	pop	{r7, pc}
  8004b3a:	46c0      	nop			@ (mov r8, r8)
- 8004b3c:	20001a30 	.word	0x20001a30
- 8004b40:	20001a38 	.word	0x20001a38
+ 8004b3c:	20001a34 	.word	0x20001a34
+ 8004b40:	20001a3c 	.word	0x20001a3c
 
 08004b44 <ButtonTask>:
 #include "Inter_led_btn.h"
 #include "Button_I.h"
 #include "Button.h"
 
-void ButtonTask() {
+void ButtonTask(void) {
  8004b44:	b580      	push	{r7, lr}
  8004b46:	af00      	add	r7, sp, #0
+    static uint32_t prev_btn_state = 1;
 
-
-	btn_state = HAL_GPIO_ReadPin(GPIOC, GPIO_PIN_13);
+    btn_state = HAL_GPIO_ReadPin(GPIOC, GPIO_PIN_13);
  8004b48:	2380      	movs	r3, #128	@ 0x80
  8004b4a:	019b      	lsls	r3, r3, #6
- 8004b4c:	4a08      	ldr	r2, [pc, #32]	@ (8004b70 <ButtonTask+0x2c>)
+ 8004b4c:	4a0c      	ldr	r2, [pc, #48]	@ (8004b80 <ButtonTask+0x3c>)
  8004b4e:	0019      	movs	r1, r3
  8004b50:	0010      	movs	r0, r2
  8004b52:	f7fc f86f 	bl	8000c34 <HAL_GPIO_ReadPin>
  8004b56:	0003      	movs	r3, r0
  8004b58:	001a      	movs	r2, r3
- 8004b5a:	4b06      	ldr	r3, [pc, #24]	@ (8004b74 <ButtonTask+0x30>)
+ 8004b5a:	4b0a      	ldr	r3, [pc, #40]	@ (8004b84 <ButtonTask+0x40>)
  8004b5c:	601a      	str	r2, [r3, #0]
-	if(!btn_state) ChangeBlink_State();
- 8004b5e:	4b05      	ldr	r3, [pc, #20]	@ (8004b74 <ButtonTask+0x30>)
+
+
+    if (btn_state == 1 && prev_btn_state == 0) {
+ 8004b5e:	4b09      	ldr	r3, [pc, #36]	@ (8004b84 <ButtonTask+0x40>)
  8004b60:	681b      	ldr	r3, [r3, #0]
- 8004b62:	2b00      	cmp	r3, #0
- 8004b64:	d101      	bne.n	8004b6a <ButtonTask+0x26>
- 8004b66:	f000 f811 	bl	8004b8c <ChangeBlink_State>
+ 8004b62:	2b01      	cmp	r3, #1
+ 8004b64:	d105      	bne.n	8004b72 <ButtonTask+0x2e>
+ 8004b66:	4b08      	ldr	r3, [pc, #32]	@ (8004b88 <ButtonTask+0x44>)
+ 8004b68:	681b      	ldr	r3, [r3, #0]
+ 8004b6a:	2b00      	cmp	r3, #0
+ 8004b6c:	d101      	bne.n	8004b72 <ButtonTask+0x2e>
+        ChangeBlink_State();
+ 8004b6e:	f000 f817 	bl	8004ba0 <ChangeBlink_State>
+    }
 
-
+    prev_btn_state = btn_state;
+ 8004b72:	4b04      	ldr	r3, [pc, #16]	@ (8004b84 <ButtonTask+0x40>)
+ 8004b74:	681a      	ldr	r2, [r3, #0]
+ 8004b76:	4b04      	ldr	r3, [pc, #16]	@ (8004b88 <ButtonTask+0x44>)
+ 8004b78:	601a      	str	r2, [r3, #0]
 }
- 8004b6a:	46c0      	nop			@ (mov r8, r8)
- 8004b6c:	46bd      	mov	sp, r7
- 8004b6e:	bd80      	pop	{r7, pc}
- 8004b70:	48000800 	.word	0x48000800
- 8004b74:	20001a48 	.word	0x20001a48
+ 8004b7a:	46c0      	nop			@ (mov r8, r8)
+ 8004b7c:	46bd      	mov	sp, r7
+ 8004b7e:	bd80      	pop	{r7, pc}
+ 8004b80:	48000800 	.word	0x48000800
+ 8004b84:	20001a4c 	.word	0x20001a4c
+ 8004b88:	20000010 	.word	0x20000010
 
-08004b78 <GetBlink_State>:
+08004b8c <GetBlink_State>:
 #include "Inter_led_btn_I.h"
 #include "Inter_led_btn.h"
 
 uint32_t GetBlink_State() {
- 8004b78:	b580      	push	{r7, lr}
- 8004b7a:	af00      	add	r7, sp, #0
-
-	return blink;
- 8004b7c:	4b02      	ldr	r3, [pc, #8]	@ (8004b88 <GetBlink_State+0x10>)
- 8004b7e:	681b      	ldr	r3, [r3, #0]
-}
- 8004b80:	0018      	movs	r0, r3
- 8004b82:	46bd      	mov	sp, r7
- 8004b84:	bd80      	pop	{r7, pc}
- 8004b86:	46c0      	nop			@ (mov r8, r8)
- 8004b88:	20001a4c 	.word	0x20001a4c
-
-08004b8c <ChangeBlink_State>:
-
-void ChangeBlink_State() {
  8004b8c:	b580      	push	{r7, lr}
  8004b8e:	af00      	add	r7, sp, #0
 
+	return blink;
+ 8004b90:	4b02      	ldr	r3, [pc, #8]	@ (8004b9c <GetBlink_State+0x10>)
+ 8004b92:	681b      	ldr	r3, [r3, #0]
+}
+ 8004b94:	0018      	movs	r0, r3
+ 8004b96:	46bd      	mov	sp, r7
+ 8004b98:	bd80      	pop	{r7, pc}
+ 8004b9a:	46c0      	nop			@ (mov r8, r8)
+ 8004b9c:	20001a50 	.word	0x20001a50
+
+08004ba0 <ChangeBlink_State>:
+
+void ChangeBlink_State() {
+ 8004ba0:	b580      	push	{r7, lr}
+ 8004ba2:	af00      	add	r7, sp, #0
+
 
 	blink = !blink;
- 8004b90:	4b05      	ldr	r3, [pc, #20]	@ (8004ba8 <ChangeBlink_State+0x1c>)
- 8004b92:	681b      	ldr	r3, [r3, #0]
- 8004b94:	425a      	negs	r2, r3
- 8004b96:	4153      	adcs	r3, r2
- 8004b98:	b2db      	uxtb	r3, r3
- 8004b9a:	001a      	movs	r2, r3
- 8004b9c:	4b02      	ldr	r3, [pc, #8]	@ (8004ba8 <ChangeBlink_State+0x1c>)
- 8004b9e:	601a      	str	r2, [r3, #0]
+ 8004ba4:	4b05      	ldr	r3, [pc, #20]	@ (8004bbc <ChangeBlink_State+0x1c>)
+ 8004ba6:	681b      	ldr	r3, [r3, #0]
+ 8004ba8:	425a      	negs	r2, r3
+ 8004baa:	4153      	adcs	r3, r2
+ 8004bac:	b2db      	uxtb	r3, r3
+ 8004bae:	001a      	movs	r2, r3
+ 8004bb0:	4b02      	ldr	r3, [pc, #8]	@ (8004bbc <ChangeBlink_State+0x1c>)
+ 8004bb2:	601a      	str	r2, [r3, #0]
 }
- 8004ba0:	46c0      	nop			@ (mov r8, r8)
- 8004ba2:	46bd      	mov	sp, r7
- 8004ba4:	bd80      	pop	{r7, pc}
- 8004ba6:	46c0      	nop			@ (mov r8, r8)
- 8004ba8:	20001a4c 	.word	0x20001a4c
+ 8004bb4:	46c0      	nop			@ (mov r8, r8)
+ 8004bb6:	46bd      	mov	sp, r7
+ 8004bb8:	bd80      	pop	{r7, pc}
+ 8004bba:	46c0      	nop			@ (mov r8, r8)
+ 8004bbc:	20001a50 	.word	0x20001a50
 
-08004bac <LedTask>:
+08004bc0 <LedTask>:
 #include "Inter_led_btn.h"
 #include "Led_toggle_I.h"
 #include "Led_toggle.h"
+#include "cmsis_os.h"
 
 void LedTask() {
- 8004bac:	b580      	push	{r7, lr}
- 8004bae:	af00      	add	r7, sp, #0
+ 8004bc0:	b580      	push	{r7, lr}
+ 8004bc2:	af00      	add	r7, sp, #0
+
 
 	switch(GetBlink_State()) {
- 8004bb0:	f7ff ffe2 	bl	8004b78 <GetBlink_State>
- 8004bb4:	1e03      	subs	r3, r0, #0
- 8004bb6:	d002      	beq.n	8004bbe <LedTask+0x12>
- 8004bb8:	2b01      	cmp	r3, #1
- 8004bba:	d007      	beq.n	8004bcc <LedTask+0x20>
- 8004bbc:	e00c      	b.n	8004bd8 <LedTask+0x2c>
+ 8004bc4:	f7ff ffe2 	bl	8004b8c <GetBlink_State>
+ 8004bc8:	1e03      	subs	r3, r0, #0
+ 8004bca:	d002      	beq.n	8004bd2 <LedTask+0x12>
+ 8004bcc:	2b01      	cmp	r3, #1
+ 8004bce:	d011      	beq.n	8004bf4 <LedTask+0x34>
+ 8004bd0:	e015      	b.n	8004bfe <LedTask+0x3e>
 		case 0:
 			HAL_GPIO_WritePin(GPIOA, GPIO_PIN_5, 0);
- 8004bbe:	2390      	movs	r3, #144	@ 0x90
- 8004bc0:	05db      	lsls	r3, r3, #23
- 8004bc2:	2200      	movs	r2, #0
- 8004bc4:	2120      	movs	r1, #32
- 8004bc6:	0018      	movs	r0, r3
- 8004bc8:	f7fc f851 	bl	8000c6e <HAL_GPIO_WritePin>
+ 8004bd2:	2390      	movs	r3, #144	@ 0x90
+ 8004bd4:	05db      	lsls	r3, r3, #23
+ 8004bd6:	2200      	movs	r2, #0
+ 8004bd8:	2120      	movs	r1, #32
+ 8004bda:	0018      	movs	r0, r3
+ 8004bdc:	f7fc f847 	bl	8000c6e <HAL_GPIO_WritePin>
+			break;
+ 8004be0:	e015      	b.n	8004c0e <LedTask+0x4e>
 		case 1:
-			HAL_GPIO_TogglePin(GPIOA, GPIO_PIN_5);
- 8004bcc:	2390      	movs	r3, #144	@ 0x90
- 8004bce:	05db      	lsls	r3, r3, #23
- 8004bd0:	2120      	movs	r1, #32
- 8004bd2:	0018      	movs	r0, r3
- 8004bd4:	f7fc f868 	bl	8000ca8 <HAL_GPIO_TogglePin>
+			while(GetBlink_State()){
+				HAL_GPIO_TogglePin(GPIOA, GPIO_PIN_5);
+ 8004be2:	2390      	movs	r3, #144	@ 0x90
+ 8004be4:	05db      	lsls	r3, r3, #23
+ 8004be6:	2120      	movs	r1, #32
+ 8004be8:	0018      	movs	r0, r3
+ 8004bea:	f7fc f85d 	bl	8000ca8 <HAL_GPIO_TogglePin>
+				osDelay(250);
+ 8004bee:	20fa      	movs	r0, #250	@ 0xfa
+ 8004bf0:	f7fd fe56 	bl	80028a0 <osDelay>
+			while(GetBlink_State()){
+ 8004bf4:	f7ff ffca 	bl	8004b8c <GetBlink_State>
+ 8004bf8:	1e03      	subs	r3, r0, #0
+ 8004bfa:	d1f2      	bne.n	8004be2 <LedTask+0x22>
+			}
+			break;
+ 8004bfc:	e007      	b.n	8004c0e <LedTask+0x4e>
 		default:
 			HAL_GPIO_WritePin(GPIOA, GPIO_PIN_5, 0);
- 8004bd8:	2390      	movs	r3, #144	@ 0x90
- 8004bda:	05db      	lsls	r3, r3, #23
- 8004bdc:	2200      	movs	r2, #0
- 8004bde:	2120      	movs	r1, #32
- 8004be0:	0018      	movs	r0, r3
- 8004be2:	f7fc f844 	bl	8000c6e <HAL_GPIO_WritePin>
+ 8004bfe:	2390      	movs	r3, #144	@ 0x90
+ 8004c00:	05db      	lsls	r3, r3, #23
+ 8004c02:	2200      	movs	r2, #0
+ 8004c04:	2120      	movs	r1, #32
+ 8004c06:	0018      	movs	r0, r3
+ 8004c08:	f7fc f831 	bl	8000c6e <HAL_GPIO_WritePin>
+			break;
+ 8004c0c:	46c0      	nop			@ (mov r8, r8)
 
 
 			}
 
 }
- 8004be6:	46c0      	nop			@ (mov r8, r8)
- 8004be8:	46bd      	mov	sp, r7
- 8004bea:	bd80      	pop	{r7, pc}
+ 8004c0e:	46c0      	nop			@ (mov r8, r8)
+ 8004c10:	46bd      	mov	sp, r7
+ 8004c12:	bd80      	pop	{r7, pc}
 
-08004bec <memset>:
- 8004bec:	0003      	movs	r3, r0
- 8004bee:	1882      	adds	r2, r0, r2
- 8004bf0:	4293      	cmp	r3, r2
- 8004bf2:	d100      	bne.n	8004bf6 <memset+0xa>
- 8004bf4:	4770      	bx	lr
- 8004bf6:	7019      	strb	r1, [r3, #0]
- 8004bf8:	3301      	adds	r3, #1
- 8004bfa:	e7f9      	b.n	8004bf0 <memset+0x4>
+08004c14 <memset>:
+ 8004c14:	0003      	movs	r3, r0
+ 8004c16:	1882      	adds	r2, r0, r2
+ 8004c18:	4293      	cmp	r3, r2
+ 8004c1a:	d100      	bne.n	8004c1e <memset+0xa>
+ 8004c1c:	4770      	bx	lr
+ 8004c1e:	7019      	strb	r1, [r3, #0]
+ 8004c20:	3301      	adds	r3, #1
+ 8004c22:	e7f9      	b.n	8004c18 <memset+0x4>
 
-08004bfc <__libc_init_array>:
- 8004bfc:	b570      	push	{r4, r5, r6, lr}
- 8004bfe:	2600      	movs	r6, #0
- 8004c00:	4c0c      	ldr	r4, [pc, #48]	@ (8004c34 <__libc_init_array+0x38>)
- 8004c02:	4d0d      	ldr	r5, [pc, #52]	@ (8004c38 <__libc_init_array+0x3c>)
- 8004c04:	1b64      	subs	r4, r4, r5
- 8004c06:	10a4      	asrs	r4, r4, #2
- 8004c08:	42a6      	cmp	r6, r4
- 8004c0a:	d109      	bne.n	8004c20 <__libc_init_array+0x24>
- 8004c0c:	2600      	movs	r6, #0
- 8004c0e:	f000 f823 	bl	8004c58 <_init>
- 8004c12:	4c0a      	ldr	r4, [pc, #40]	@ (8004c3c <__libc_init_array+0x40>)
- 8004c14:	4d0a      	ldr	r5, [pc, #40]	@ (8004c40 <__libc_init_array+0x44>)
- 8004c16:	1b64      	subs	r4, r4, r5
- 8004c18:	10a4      	asrs	r4, r4, #2
- 8004c1a:	42a6      	cmp	r6, r4
- 8004c1c:	d105      	bne.n	8004c2a <__libc_init_array+0x2e>
- 8004c1e:	bd70      	pop	{r4, r5, r6, pc}
- 8004c20:	00b3      	lsls	r3, r6, #2
- 8004c22:	58eb      	ldr	r3, [r5, r3]
- 8004c24:	4798      	blx	r3
- 8004c26:	3601      	adds	r6, #1
- 8004c28:	e7ee      	b.n	8004c08 <__libc_init_array+0xc>
- 8004c2a:	00b3      	lsls	r3, r6, #2
- 8004c2c:	58eb      	ldr	r3, [r5, r3]
- 8004c2e:	4798      	blx	r3
- 8004c30:	3601      	adds	r6, #1
- 8004c32:	e7f2      	b.n	8004c1a <__libc_init_array+0x1e>
- 8004c34:	08004d44 	.word	0x08004d44
- 8004c38:	08004d44 	.word	0x08004d44
- 8004c3c:	08004d48 	.word	0x08004d48
- 8004c40:	08004d44 	.word	0x08004d44
+08004c24 <__libc_init_array>:
+ 8004c24:	b570      	push	{r4, r5, r6, lr}
+ 8004c26:	2600      	movs	r6, #0
+ 8004c28:	4c0c      	ldr	r4, [pc, #48]	@ (8004c5c <__libc_init_array+0x38>)
+ 8004c2a:	4d0d      	ldr	r5, [pc, #52]	@ (8004c60 <__libc_init_array+0x3c>)
+ 8004c2c:	1b64      	subs	r4, r4, r5
+ 8004c2e:	10a4      	asrs	r4, r4, #2
+ 8004c30:	42a6      	cmp	r6, r4
+ 8004c32:	d109      	bne.n	8004c48 <__libc_init_array+0x24>
+ 8004c34:	2600      	movs	r6, #0
+ 8004c36:	f000 f823 	bl	8004c80 <_init>
+ 8004c3a:	4c0a      	ldr	r4, [pc, #40]	@ (8004c64 <__libc_init_array+0x40>)
+ 8004c3c:	4d0a      	ldr	r5, [pc, #40]	@ (8004c68 <__libc_init_array+0x44>)
+ 8004c3e:	1b64      	subs	r4, r4, r5
+ 8004c40:	10a4      	asrs	r4, r4, #2
+ 8004c42:	42a6      	cmp	r6, r4
+ 8004c44:	d105      	bne.n	8004c52 <__libc_init_array+0x2e>
+ 8004c46:	bd70      	pop	{r4, r5, r6, pc}
+ 8004c48:	00b3      	lsls	r3, r6, #2
+ 8004c4a:	58eb      	ldr	r3, [r5, r3]
+ 8004c4c:	4798      	blx	r3
+ 8004c4e:	3601      	adds	r6, #1
+ 8004c50:	e7ee      	b.n	8004c30 <__libc_init_array+0xc>
+ 8004c52:	00b3      	lsls	r3, r6, #2
+ 8004c54:	58eb      	ldr	r3, [r5, r3]
+ 8004c56:	4798      	blx	r3
+ 8004c58:	3601      	adds	r6, #1
+ 8004c5a:	e7f2      	b.n	8004c42 <__libc_init_array+0x1e>
+ 8004c5c:	08004d6c 	.word	0x08004d6c
+ 8004c60:	08004d6c 	.word	0x08004d6c
+ 8004c64:	08004d70 	.word	0x08004d70
+ 8004c68:	08004d6c 	.word	0x08004d6c
 
-08004c44 <memcpy>:
- 8004c44:	2300      	movs	r3, #0
- 8004c46:	b510      	push	{r4, lr}
- 8004c48:	429a      	cmp	r2, r3
- 8004c4a:	d100      	bne.n	8004c4e <memcpy+0xa>
- 8004c4c:	bd10      	pop	{r4, pc}
- 8004c4e:	5ccc      	ldrb	r4, [r1, r3]
- 8004c50:	54c4      	strb	r4, [r0, r3]
- 8004c52:	3301      	adds	r3, #1
- 8004c54:	e7f8      	b.n	8004c48 <memcpy+0x4>
+08004c6c <memcpy>:
+ 8004c6c:	2300      	movs	r3, #0
+ 8004c6e:	b510      	push	{r4, lr}
+ 8004c70:	429a      	cmp	r2, r3
+ 8004c72:	d100      	bne.n	8004c76 <memcpy+0xa>
+ 8004c74:	bd10      	pop	{r4, pc}
+ 8004c76:	5ccc      	ldrb	r4, [r1, r3]
+ 8004c78:	54c4      	strb	r4, [r0, r3]
+ 8004c7a:	3301      	adds	r3, #1
+ 8004c7c:	e7f8      	b.n	8004c70 <memcpy+0x4>
 	...
 
-08004c58 <_init>:
- 8004c58:	b5f8      	push	{r3, r4, r5, r6, r7, lr}
- 8004c5a:	46c0      	nop			@ (mov r8, r8)
- 8004c5c:	bcf8      	pop	{r3, r4, r5, r6, r7}
- 8004c5e:	bc08      	pop	{r3}
- 8004c60:	469e      	mov	lr, r3
- 8004c62:	4770      	bx	lr
+08004c80 <_init>:
+ 8004c80:	b5f8      	push	{r3, r4, r5, r6, r7, lr}
+ 8004c82:	46c0      	nop			@ (mov r8, r8)
+ 8004c84:	bcf8      	pop	{r3, r4, r5, r6, r7}
+ 8004c86:	bc08      	pop	{r3}
+ 8004c88:	469e      	mov	lr, r3
+ 8004c8a:	4770      	bx	lr
 
-08004c64 <_fini>:
- 8004c64:	b5f8      	push	{r3, r4, r5, r6, r7, lr}
- 8004c66:	46c0      	nop			@ (mov r8, r8)
- 8004c68:	bcf8      	pop	{r3, r4, r5, r6, r7}
- 8004c6a:	bc08      	pop	{r3}
- 8004c6c:	469e      	mov	lr, r3
- 8004c6e:	4770      	bx	lr
+08004c8c <_fini>:
+ 8004c8c:	b5f8      	push	{r3, r4, r5, r6, r7, lr}
+ 8004c8e:	46c0      	nop			@ (mov r8, r8)
+ 8004c90:	bcf8      	pop	{r3, r4, r5, r6, r7}
+ 8004c92:	bc08      	pop	{r3}
+ 8004c94:	469e      	mov	lr, r3
+ 8004c96:	4770      	bx	lr
